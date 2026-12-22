@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "landmarks": [
+    {"name": "Jama Masjid, Ahmedabad", "asset": "jama-masjid", "lat": 23.0238, "lng": 72.5872, "width_metres": 90, "bearing": 0, "features": [{"key": "courtyard", "label": "Courtyard"}, {"key": "entrance", "label": "Hall entrance"}, {"key": "prayer-hall", "label": "Prayer hall"}]},
+    {"name": "Bhadra Fort", "asset": "bhadra-fort", "lat": 23.0236, "lng": 72.5811, "width_metres": 90, "bearing": 0, "features": [{"key": "citadel-gate", "label": "Citadel gate"}]},
+    {"name": "Sidi Saiyyed Mosque", "asset": "sidi-saiyyed", "lat": 23.0269, "lng": 72.5811, "width_metres": 70, "bearing": 0, "features": [{"key": "lattice-window", "label": "Lattice window"}]}
+  ]
+}

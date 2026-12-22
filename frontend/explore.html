@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#182223">
+  <title>Explore Old Ahmedabad | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/explore.css?v=20261221b">
+  <script defer src="https://cdn.jsdelivr.net/npm/babylonjs@9.0.0/babylon.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/babylonjs-loaders@9.0.0/babylonjs.loaders.min.js"></script>
+  <script defer src="/explore.js"></script>
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="explore">
+  <header class="explore-header">
+    <a href="/" class="explore-brand">Virasat Atlas</a>
+    <nav aria-label="Virasat Atlas">
+      <a href="/index.html">Map and search</a>
+      <a href="/preserve.html">Preserve archive</a>
+    </nav>
+  </header>
+  <main class="explore-layout">
+    <section class="explore-stage" aria-label="Walkable heritage pilot">
+      <canvas id="explore-world" tabindex="0" aria-label="Old Ahmedabad 3D world"></canvas>
+      <canvas id="explore-minimap" width="180" height="130" aria-label="Pilot minimap. Your position is blue; landmarks are gold."></canvas>
+      <div class="explore-overlay">
+        <p class="explore-kicker">Local pilot · Illustrative models</p>
+        <h1>Old Ahmedabad</h1>
+        <p id="explore-status" role="status">Loading the 3D world…</p>
+        <p id="explore-nearby" aria-live="polite"></p>
+      </div>
+      <div class="explore-controls" id="explore-controls" hidden>
+        <button id="explore-walk" type="button">Walk</button>
+        <button id="explore-inspect" type="button" disabled>Inspect nearby feature</button>
+        <button id="explore-reset" type="button">Return to courtyard</button>
+        <div class="touch-walk" aria-label="On-screen walking controls">
+          <button type="button" data-move="TurnLeft" aria-label="Look left">↶</button>
+          <button type="button" data-move="KeyW" aria-label="Move forward">↑</button>
+          <button type="button" data-move="TurnRight" aria-label="Look right">↷</button>
+          <button type="button" data-move="KeyA" aria-label="Move left">←</button>
+          <button type="button" data-move="KeyS" aria-label="Move backward">↓</button>
+          <button type="button" data-move="KeyD" aria-label="Move right">→</button>
+        </div>
+      </div>
+    </section>
+    <aside class="explore-panel" aria-label="Pilot navigation and evidence">
+      <div class="explore-subbar"><a class="hx-back" href="/3d.html">← Back to 3D views</a></div>
+      <h2>Landmarks</h2>
+      <p>Use WASD or arrow keys to move, hold Shift to move faster, and drag or lock the mouse to look. Press E at a marked feature.</p>
+      <div id="explore-landmarks" class="explore-landmarks"></div>
+      <section id="explore-evidence" aria-live="polite">
+        <h2>Evidence</h2>
+        <p>Approach a gold marker to read approved claims for that feature.</p>
+      </section>
+      <p class="explore-credit">The scene is a simplified interpretation of the pilot area. Building dimensions and context are illustrative.</p>
+      <a href="https://whc.unesco.org/en/urban-heritage-atlas/ahmedabad/" target="_blank" rel="noopener">UNESCO reference</a>
+    </aside>
+  </main>
+</body>
+</html>

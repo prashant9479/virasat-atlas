@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>3D | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <style>
+    .d3-grid { display: grid; gap: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 18px; }
+    .d3-grid.small { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-top: 14px; }
+    .d3-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .d3-photo { aspect-ratio: 16 / 9; overflow: hidden; background: var(--muted-bg, var(--sandstone-deep, #e4d9bf)); }
+    .d3-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .d3-body { padding: 14px 18px 6px; flex: 1; display: grid; gap: 6px; align-content: start; }
+    .d3-body h2 { margin: 0; font-size: 22px; color: var(--indigo); line-height: 1.2; }
+    .d3-body p { margin: 0; }
+    .d3-actions { padding: 8px 18px 18px; margin-top: auto; }
+    .d3-actions .btn { display: block; text-align: center; width: 100%; box-sizing: border-box; font-size: 16px; padding: 12px; }
+    .d3-tag { display: inline-block; background: var(--sandstone); border-radius: 999px; padding: 2px 10px; font-size: 12.5px; font-weight: 600; color: var(--ink-soft); width: fit-content; }
+    .d3-tag.real { background: var(--turmeric); color: #1B2230; }
+    .d3-card.minor .d3-body h2 { font-size: 17px; }
+    .d3-card.minor .d3-photo { aspect-ratio: 21 / 9; }
+    .d3-more { margin: 26px 0 0; font-size: 15px; color: var(--ink-soft); }
+    @media (max-width: 760px) { .d3-grid { grid-template-columns: 1fr; } }
+  </style>
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main" style="max-width: 1100px">
+    <header>
+      <p class="crumbs"><a class="crumb-back" href="/index.html">← Back to map</a></p>
+      <h1>3D</h1>
+      <p>Monuments you can turn around and look at. The first two are rebuilt from real photographs, so what you see is what the photos show. The third is an illustrative model of an old city.</p>
+    </header>
+    <div class="d3-grid" id="d3-grid">
+      <article class="d3-card">
+        <div class="d3-photo" data-name="Rani ki Vav"></div>
+        <div class="d3-body">
+          <span class="d3-tag real">Rebuilt from real photos</span>
+          <h2 id="d3-title-rani-ki-vav">Rani ki Vav: reconstructed from 168 photos</h2>
+          <p>The 11th century stepwell in Patan, rebuilt in 3D from free Wikimedia photographs. Drag to turn it.</p>
+        </div>
+        <div class="d3-actions"><a class="btn primary" href="/reconstruction.html?name=rani-ki-vav">Open the reconstruction</a></div>
+      </article>
+      <article class="d3-card">
+        <div class="d3-photo" data-name="Taj Mahal"></div>
+        <div class="d3-body">
+          <span class="d3-tag real">Rebuilt from real photos</span>
+          <h2 id="d3-title-taj-mahal">Taj Mahal: reconstructed from 102 photos</h2>
+          <p>The marble mausoleum in Agra, rebuilt in 3D from free Wikimedia photographs. Drag to turn it.</p>
+        </div>
+        <div class="d3-actions"><a class="btn primary" href="/reconstruction.html?name=taj-mahal">Open the reconstruction</a></div>
+      </article>
+    </div>
+    <p class="d3-more">More ways to see a monument in 3D</p>
+    <div class="d3-grid small">
+      <article class="d3-card minor">
+        <div class="d3-body">
+          <span class="d3-tag">3D model of any monument</span>
+          <h2>Any monument on the map</h2>
+          <p>Open a monument, then choose Explore 360° or Fly in Google Earth. Where a real model exists you can also walk inside it.</p>
+        </div>
+        <div class="d3-actions"><a class="btn outline" href="/index.html">Open the map</a></div>
+      </article>
+      <article class="d3-card minor">
+        <div class="d3-body">
+          <span class="d3-tag">Experimental</span>
+          <h2>Old Ahmedabad walk (illustrative pilot)</h2>
+          <p>A walk through the old city's pols in a simple built model. It shows the layout, not exact buildings.</p>
+        </div>
+        <div class="d3-actions"><a class="btn outline" href="/explore.html">Start the walk</a></div>
+      </article>
+    </div>
+    <script>
+    (function () {
+      fetch('/assets/reconstructions/manifest.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (m) {
+        Object.keys(m).forEach(function (name) {
+          var t = document.getElementById('d3-title-' + m[name].slug); if (t) t.textContent = name + ': reconstructed from ' + m[name].photos_used + ' photos';
+        });
+      }).catch(function () {});
+      fetch('/api/v1/sites?limit=500').then(function (r) { return r.json(); }).then(function (data) {
+        var byName = {}; (data.items || []).forEach(function (s) { byName[s.name] = s; });
+        document.querySelectorAll('.d3-photo').forEach(function (box) {
+          var s = byName[box.dataset.name]; if (!s) return;
+          fetch('/api/v1/sites/' + encodeURIComponent(s.id) + '/image').then(function (r) { return r.ok ? r.json() : {}; }).then(function (im) {
+            if (!im.image_url) return;
+            var img = document.createElement('img'); img.alt = ''; img.loading = 'lazy'; img.src = im.image_url; img.onerror = function () { img.remove(); }; box.append(img);
+          }).catch(function () {});
+        });
+      }).catch(function () {});
+    })();
+  </script>
+</body>
+</html>

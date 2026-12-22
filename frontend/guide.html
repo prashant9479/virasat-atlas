@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Demo guide | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <style>
+    .guide-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); margin: 18px 0 26px; }
+    .guide-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: grid; gap: 10px; align-content: start; }
+    .guide-card h2 { font-size: 20px; color: var(--indigo); }
+    .guide-card ol { list-style: decimal; padding-left: 20px; display: grid; gap: 6px; }
+    .guide-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .guide-note { background: #FFF4D1; border: 1px solid var(--turmeric); border-radius: var(--radius); padding: 12px 14px; }
+    .guide-flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 0; }
+    .guide-flow span { background: var(--indigo-soft); border-radius: 999px; padding: 3px 12px; font-weight: 600; color: var(--indigo); }
+    .guide-phone { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; margin-top: 22px; padding: 14px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+    .guide-phone h2 { font-size: 18px; margin-bottom: 4px; }
+    .guide-phone img { border: 1px solid var(--line); border-radius: 6px; }
+    table.guide-table { border-collapse: collapse; width: 100%; background: #fff; }
+    .guide-table th, .guide-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  </style>
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main">
+    <header>
+      <p class="crumbs"><a class="crumb-back" href="/index.html">← Back to map</a></p>
+      <h1>Demo guide</h1>
+      <p>Virasat Atlas turns scattered heritage records (field notes, scanned manuscripts, photographs) into a searchable, mapped, explorable archive. Follow the three paths below, each takes about a minute.</p>
+      <p><button class="btn primary" type="button" data-start-tour="auto">Start the 90-second tour (auto-play)</button> <span class="muted">or press &ldquo;Take the tour&rdquo; in the top bar to step through it yourself.</span></p>
+      <p class="guide-flow" aria-label="How the archive works"><span>Upload</span> then <span>Read the text</span> then <span>Translate</span> then <span>Review</span> then <span>Publish</span> then <span>Search, Ask, Map, 3D</span></p>
+    </header>
+
+    <div class="guide-grid">
+      <section class="guide-card" aria-labelledby="p1">
+        <h2 id="p1">Path 1: See it in 3D</h2>
+        <p>Heritage sites you can look at from every side.</p>
+        <ol>
+          <li>Open the <strong>3D</strong> page and choose the <strong>Rani ki Vav</strong> reconstruction. It is rebuilt from 168 real photographs.</li>
+          <li>Drag to turn it, scroll to zoom. Every photo used is credited.</li>
+          <li>For any other monument, open it on the map and choose <strong>Fly in Google Earth</strong> or <strong>Explore 360°</strong>.</li>
+        </ol>
+        <div class="guide-links">
+          <a class="btn primary" href="/reconstruction.html?name=rani-ki-vav">Open the Rani ki Vav reconstruction</a>
+          <a class="btn outline" href="/3d.html">All 3D views</a>
+        </div>
+      </section>
+
+      <section class="guide-card" aria-labelledby="p2">
+        <h2 id="p2">Path 2: Read and translate documents</h2>
+        <p>Old pages in Hindi, Gujarati or Sanskrit become searchable English text.</p>
+        <ol>
+          <li>Open Preserve and sign in with your researcher email and password.</li>
+          <li>Upload a page, field note, or review a visitor monument submission.</li>
+          <li>Check line confidence, edit or translate, approve facts, or moderate entries.</li>
+        </ol>
+        <div class="guide-links">
+          <a class="btn primary" href="/preserve.html">Open Preserve</a>
+          <a class="btn outline" href="/accuracy.html">Reading accuracy</a>
+          <a class="btn outline" href="/ask.html?q=How%20many%20storeys%20does%20Rani%20ki%20Vav%20have%3F">Ask a question</a>
+        </div>
+      </section>
+
+      <section class="guide-card" aria-labelledby="p3">
+        <h2 id="p3">Path 3: Explore the map and 360° views</h2>
+        <p>Every site sits on the map, with region filters, street-level tours, and photo identification.</p>
+        <ol>
+          <li>Filter the map by state, type, or era.</li>
+          <li>Open <strong>360° Tours</strong> to look around real monuments in street-level imagery.</li>
+          <li>Try <strong>Identify</strong> with a photo of a monument.</li>
+        </ol>
+        <div class="guide-links">
+          <a class="btn primary" href="/tours.html">Browse 360° tours</a>
+          <a class="btn outline" href="/identify.html">Identify a photo</a>
+        </div>
+      </section>
+    </div>
+
+    <h2>How to read the labels</h2>
+    <table class="guide-table">
+      <tr><td><span class="tag ok">Approved claim</span></td><td>A researcher checked this fact against a source.</td></tr>
+      <tr><td><span class="tag ok">Site record</span></td><td>Basic facts (type, era, place) from the archive's site list.</td></tr>
+      <tr><td><span class="tag check">AI reading</span></td><td>Text read by AI from a page image. Check against the original.</td></tr>
+      <tr><td><span class="tag check">Machine translation</span></td><td>Automatic translation. Names and heritage terms can be wrong.</td></tr>
+      <tr><td><span class="tag">Generated</span></td><td>A 3D shape made by the app, not a scan of the real building.</td></tr>
+    </table>
+
+    <section class="guide-phone" aria-labelledby="phone-heading">
+      <img src="/assets/qr-live.svg" width="150" height="150" alt="QR code that opens the live Virasat Atlas site">
+      <div>
+        <h2 id="phone-heading">Open it on your phone</h2>
+        <p>Scan the code, or go to <a href="https://virasat-atlas.onrender.com/">virasat-atlas.onrender.com</a>. The map, photos, Ask, the tour and 3D all work on a phone.</p>
+        <p class="muted">The free server sleeps when nobody uses it, so the first page can take up to a minute. Open it once before presenting.</p>
+      </div>
+    </section>
+
+    <p class="guide-note" style="margin-top:22px">The AI features send data to Google's AI service only after consent, never keep the visitor's photo, and say "not sure" instead of guessing. Free hosting sleeps when idle, so the first page can take up to a minute.</p>
+  </main>
+</body>
+</html>

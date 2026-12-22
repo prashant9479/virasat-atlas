@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reconstruction | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <style>
+    .rc-stage { position: relative; height: min(68vh, 640px); min-height: 360px; background: #1B2230; border-radius: 10px; overflow: hidden; }
+    .rc-stage:fullscreen { height: 100vh; border-radius: 0; }
+    .rc-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+    .rc-status { position: absolute; left: 12px; top: 10px; z-index: 2; background: rgba(0,0,0,.6); color: #e8ebf2; padding: 6px 10px; border-radius: 8px; max-width: calc(100% - 24px); font-size: 14px; }
+    .rc-bar { position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 2; display: flex; gap: 6px; flex-wrap: wrap; }
+    .rc-bar button { background: #fff; color: #26357F; border: 0; border-radius: 8px; padding: 8px 12px; font: 600 14px var(--sans); cursor: pointer; }
+    .rc-bar button.on { background: #E2A400; color: #1B2230; }
+    .rc-facts { display: grid; gap: 12px; margin: 16px 0; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .rc-facts div { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+    .rc-facts b { display: block; font-size: 22px; color: var(--indigo); }
+    .rc-honest { background: #FFF4D1; border: 1px solid var(--turmeric); border-radius: 8px; padding: 12px 14px; }
+    table.rc-credits { border-collapse: collapse; width: 100%; font-size: 14px; background: #fff; }
+    .rc-credits th, .rc-credits td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    details.rc-more summary { cursor: pointer; font-weight: 600; color: var(--indigo); margin: 12px 0 8px; }
+  </style>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+  <script src="/nav.js?v=20261221b" defer></script>
+  <script type="module" src="/reconstruction.js"></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main" style="max-width: 1100px">
+    <header>
+      <p class="crumbs"><a class="crumb-back" id="rc-map" href="/index.html">← Back to map</a> <a class="crumb-sub" href="/3d.html">All 3D views</a></p>
+      <h1 id="rc-title">Reconstruction</h1>
+      <p id="rc-lead">A 3D point cloud rebuilt from free photographs of the monument.</p>
+    </header>
+
+    <div class="rc-stage" id="rc-stage">
+      <div class="rc-status" id="rc-status" role="status">Loading the points...</div>
+      <div class="rc-bar" id="rc-bar" hidden>
+        <button type="button" id="rc-in">+ Zoom in</button><button type="button" id="rc-out">- Zoom out</button>
+        <button type="button" id="rc-reset">Reset view</button><button type="button" id="rc-front">Front</button>
+        <button type="button" id="rc-side">Side</button><button type="button" id="rc-top">Top</button>
+        <button type="button" id="rc-spin" aria-pressed="false">Auto-turn</button>
+        <button type="button" id="rc-big">Bigger dots</button><button type="button" id="rc-small">Smaller dots</button>
+        <button type="button" id="rc-full">Fullscreen</button>
+      </div>
+    </div>
+
+    <div class="rc-facts" id="rc-facts" hidden></div>
+    <p class="rc-honest" id="rc-honest" hidden></p>
+
+    <details class="rc-more" id="rc-more" hidden>
+      <summary>Photo credits (every photo that went into the reconstruction)</summary>
+      <table class="rc-credits"><thead><tr><th>Photo</th><th>Photographer</th><th>Licence</th></tr></thead><tbody id="rc-credit-rows"></tbody></table>
+    </details>
+  </main>
+</body>
+</html>

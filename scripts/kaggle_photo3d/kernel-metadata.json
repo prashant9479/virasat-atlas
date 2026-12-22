@@ -1,0 +1,13 @@
+{
+  "id": "visheshpandey30/rani-ki-vav-3d",
+  "title": "rani-ki-vav-3d",
+  "code_file": "photos_to_glb.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "dataset_sources": ["visheshpandey30/rani-ki-vav-photos"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

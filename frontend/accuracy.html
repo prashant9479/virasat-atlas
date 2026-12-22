@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reading accuracy | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+  <style>
+    .acc-summary { display: flex; gap: 12px; flex-wrap: wrap; margin: 14px 0 8px; }
+    .acc-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; font-size: 15px; }
+    .acc-table th, .acc-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+    .acc-table th { background: var(--sandstone); font-size: 13.5px; }
+    .acc-table td.num { font-variant-numeric: tabular-nums; font-weight: 600; }
+    .acc-bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--turmeric); vertical-align: middle; margin-left: 8px; }
+    .acc-cases { display: grid; gap: 14px; margin-top: 18px; }
+    .acc-case { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+    .acc-case img { width: 100%; max-width: 760px; border: 1px solid var(--line); border-radius: 6px; display: block; }
+    .acc-case summary { cursor: pointer; font-weight: 600; color: var(--indigo); }
+    .acc-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+    .acc-pair pre { white-space: pre-wrap; margin: 4px 0 0; font-family: inherit; font-size: 14px; background: var(--parchment-hi, #fbf6ea); padding: 8px; border-radius: 6px; }
+    @media (max-width: 700px) { .acc-pair { grid-template-columns: 1fr; } .acc-table { font-size: 13.5px; } }
+  </style>
+</head>
+<body class="preserve">
+  <main class="preserve-main" style="max-width: 980px">
+    <header>
+      <p class="crumbs"><a class="crumb-back" href="/preserve.html">← Back to Preserve</a> <a class="crumb-sub" href="/index.html">Atlas map</a></p>
+      <h1>How accurately does the archive read?</h1>
+      <p>We test our own reading. Three short passages we wrote ourselves, so the correct text is known exactly, were printed in Hindi, Gujarati and English, then copied as a real archive meets them: clean, on aged paper, tilted, and as a quick low-resolution phone scan. The archive's own text recognition (Tesseract) read every copy, and we compare what it read with the correct text.</p>
+    </header>
+    <p id="acc-status" role="status">Loading the results…</p>
+    <section id="acc-body" hidden>
+      <div class="acc-summary stat-tiles" id="acc-summary"></div>
+      <table class="acc-table">
+        <caption class="sr-only">Reading accuracy by language and page condition</caption>
+        <thead><tr><th scope="col">Language</th><th scope="col">Page</th><th scope="col">Characters right</th><th scope="col">Words read exactly</th></tr></thead>
+        <tbody id="acc-rows"></tbody>
+      </table>
+      <p class="muted" id="acc-note"></p>
+      <h2 style="margin-top:22px">See each test page</h2>
+      <div class="acc-cases" id="acc-cases"></div>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var $ = function (id) { return document.getElementById('acc-' + id); };
+      function el(tag, text, cls) { var n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; return n; }
+      fetch('/assets/ocr_accuracy.json', { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error('The results are not available yet. Run python scripts/measure_ocr.py.');
+        return r.json();
+      }).then(function (data) {
+        var langs = {};
+        data.results.forEach(function (row) { (langs[row.language] = langs[row.language] || []).push(row); });
+        Object.keys(langs).forEach(function (lang) {
+          var rows = langs[lang], avg = rows.reduce(function (a, r) { return a + r.character_accuracy; }, 0) / rows.length;
+          var tile = el('div', null, 'stat-tile'); tile.append(el('strong', avg.toFixed(1) + '%'), el('span', lang + ', characters right (average)'));
+          $('summary').append(tile);
+        });
+        data.results.forEach(function (row) {
+          var tr = el('tr');
+          tr.append(el('td', row.language), el('td', row.condition));
+          var c = el('td', row.character_accuracy.toFixed(1) + '%', 'num'); var bar = el('span', null, 'acc-bar'); bar.style.width = Math.max(4, (row.character_accuracy - 80) * 4) + 'px'; c.append(bar);
+          tr.append(c, el('td', row.word_accuracy.toFixed(1) + '%', 'num'));
+          $('rows').append(tr);
+          var box = el('details', null, 'acc-case');
+          box.append(el('summary', row.language + ': ' + row.condition + ' (' + row.character_accuracy.toFixed(1) + '% characters right)'));
+          var img = el('img'); img.loading = 'lazy'; img.src = row.image; img.alt = row.language + ' test page, ' + row.condition;
+          var pair = el('div', null, 'acc-pair');
+          var a = el('div'); a.append(el('strong', 'Correct text'), el('pre', row.truth));
+          var b = el('div'); b.append(el('strong', 'What the archive read'), el('pre', row.read));
+          pair.append(a, b);
+          box.append(img, pair);
+          $('cases').append(box);
+        });
+        $('note').textContent = 'Measured on ' + new Date(data.measured_on).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })
+          + ' with ' + data.engine + '. ' + data.note + ' Handwriting and damaged manuscripts are much harder; that is why every reading shows its confidence per line and a researcher checks it before any fact is published.';
+        $('body').hidden = false; $('status').hidden = true;
+      }).catch(function (error) { $('status').textContent = error.message; });
+    })();
+  </script>
+</body>
+</html>

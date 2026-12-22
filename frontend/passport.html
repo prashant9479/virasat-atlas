@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Monument passport | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/theme.css?v=20261221e">
+  <script src="/nav.js?v=20261221b" defer></script>
+  <style>
+    .pp-wrap { max-width: 210mm; margin: 18px auto 34px; padding: 0 14px; display: grid; gap: 14px; }
+    .pp-tools {
+      background: var(--parchment-hi); border: 1px solid var(--line); border-radius: 14px;
+      padding: 14px 16px; display: grid; gap: 10px;
+      box-shadow: 0 2px 10px rgba(29, 36, 50, 0.06);
+    }
+    .pp-tools-top { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+    .pp-tools-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .pp-tools-meta { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: space-between; font-size: 13.5px; color: var(--ink-soft); }
+    .pp-tools-meta p { margin: 0; }
+    .pp-switch { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pp-switch select { padding: 7px 10px; border-radius: 8px; border: 1.5px solid var(--sandstone-deep); background: var(--parchment-hi); font: 600 13.5px var(--sans); max-width: 260px; }
+
+    .pp-picker { max-width: 680px; margin: 18px auto; width: 100%; display: grid; gap: 12px; }
+    .pp-picker h1 { margin: 0; font-family: var(--serif); font-size: 28px; color: var(--indigo); }
+    .pp-picker-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .pp-picker-row select { flex: 1 1 260px; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--sandstone-deep); background: var(--parchment-hi); font: inherit; }
+    .pp-quick { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+    .pp-status { text-align: center; padding: 24px 12px; color: var(--ink-soft); font-size: 15px; }
+    .pp-sheet {
+      width: 210mm; min-height: 297mm; margin: 0 auto 30px; background: #fff; color: #1B2230;
+      padding: 14mm 14mm 10mm; box-sizing: border-box; border-radius: 8px; border: 1px solid var(--line);
+      box-shadow: 0 8px 30px rgba(27, 34, 48, .14); display: flex; flex-direction: column; gap: 7mm;
+      font-size: 10.5pt; line-height: 1.42;
+    }
+    .pp-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10mm; border-bottom: 3px solid var(--turmeric, #E2A400); padding-bottom: 4mm; }
+    .pp-head h1 { margin: 0; font-family: var(--serif); font-size: 24pt; color: var(--indigo, #26357F); line-height: 1.1; }
+    .pp-names { margin: 1.5mm 0 0; font-size: 12.5pt; color: #3a3f4f; }
+    .pp-sub { margin: 1mm 0 0; color: #5a6072; }
+    .pp-brand { text-align: right; font-size: 9pt; color: #5a6072; white-space: nowrap; }
+    .pp-brand strong { display: block; font-size: 12pt; color: var(--indigo, #26357F); font-family: var(--serif); }
+    .pp-badges { display: flex; gap: 2mm; flex-wrap: wrap; margin-top: 2.5mm; }
+    .pp-badges span { border: 1px solid #c9b896; border-radius: 99px; padding: .5mm 3mm; font-size: 9pt; background: #faf8f3; }
+    .pp-badges .gold { background: var(--turmeric, #E2A400); border-color: var(--turmeric, #E2A400); color: #1B2230; font-weight: 700; }
+    .pp-main { display: grid; grid-template-columns: 74mm 1fr; gap: 7mm; align-items: start; }
+    .pp-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3mm; display: block; }
+    .pp-credit { font-size: 7.5pt; color: #5a6072; margin: 1.5mm 0 0; }
+    .pp-desc p { margin: 0 0 2mm; }
+    .pp-source { font-size: 8.5pt; color: #5a6072; }
+    .pp h2 { font-family: var(--serif); font-size: 12.5pt; color: var(--indigo, #26357F); margin: 0 0 2.5mm; }
+    .pp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; }
+    .pp-dates, .pp-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.5mm; }
+    .pp-dates li { display: grid; grid-template-columns: 27mm 1fr; gap: 3mm; }
+    .pp-dates b { color: var(--indigo, #26357F); }
+    .pp-facts li { border-left: 3px solid var(--turmeric, #E2A400); padding-left: 3mm; }
+    .pp-proof { display: block; font-size: 8.5pt; color: #5a6072; }
+    .pp-qr { display: flex; gap: 6mm; flex-wrap: wrap; border-top: 1px solid #ddd3bd; padding-top: 4mm; margin-top: auto; }
+    .pp-qr figure { margin: 0; text-align: center; width: 34mm; }
+    .pp-qr svg { width: 26mm; height: 26mm; }
+    .pp-qr figcaption { font-size: 8.5pt; font-weight: 600; }
+    .pp-foot { font-size: 7.5pt; color: #5a6072; border-top: 1px solid #ddd3bd; padding-top: 2mm; }
+    .pp-empty { color: #5a6072; font-size: 9.5pt; margin: 0; }
+
+    @media (max-width: 820px) {
+      .pp-wrap { padding: 0 10px; }
+      .pp-sheet { width: auto; min-height: 0; margin: 0 0 24px; padding: 18px; }
+      .pp-main, .pp-cols { grid-template-columns: 1fr; }
+      .pp-tools-actions .btn { flex: 1 1 auto; }
+    }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: #fff !important; padding-top: 0 !important; }
+      .site-nav, .pp-tools, .pp-picker, .pp-status, .site-foot { display: none !important; }
+      .pp-wrap { margin: 0; padding: 0; max-width: none; }
+      .pp-sheet { box-shadow: none; border: 0; border-radius: 0; margin: 0; width: 210mm; height: 297mm; overflow: hidden; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body class="preserve">
+  <main class="pp-wrap">
+    <div class="pp-tools">
+      <div class="pp-tools-top">
+        <div class="pp-tools-actions">
+          <a id="pp-back" class="crumb-back" href="/index.html" data-back>← Back to map</a>
+          <button id="pp-print" class="btn primary" type="button" hidden>Save as PDF</button>
+          <a id="pp-story" class="btn outline" href="/story.html" hidden>Watch story</a>
+          <button id="pp-copy" class="btn ghost" type="button" hidden>Copy link</button>
+        </div>
+        <div class="pp-switch">
+          <label for="pp-select" class="sr-only">Switch monument</label>
+          <select id="pp-select" aria-label="Choose a monument"><option value="">Switch monument…</option></select>
+        </div>
+      </div>
+      <div class="pp-tools-meta">
+        <p>Print-ready A4 passport: choose <strong>Save as PDF</strong> in your browser print dialog. Scanned QR codes open this monument's verified record.</p>
+      </div>
+    </div>
+
+    <section id="pp-picker" class="preserve-card pp-picker" hidden>
+      <h1>Monument passport</h1>
+      <p class="muted">Select any monument from the archive to generate a printable one-page A4 heritage passport with photos, historical dates, verified facts, and QR codes.</p>
+      <div class="pp-picker-row">
+        <select id="pp-picker-select" aria-label="Select monument for passport"><option value="">Choose a monument…</option></select>
+        <button id="pp-picker-go" type="button" class="btn primary" disabled>Create passport</button>
+      </div>
+      <div class="pp-quick" id="pp-quick"></div>
+    </section>
+
+    <p id="pp-status" class="pp-status busy" role="status" hidden>Making the passport…</p>
+
+    <article class="pp-sheet pp" id="pp-sheet" hidden>
+      <header class="pp-head">
+        <div>
+          <h1 id="pp-name"></h1>
+          <p class="pp-names" id="pp-names" data-no-i18n></p>
+          <p class="pp-sub" id="pp-sub"></p>
+          <div class="pp-badges" id="pp-badges"></div>
+        </div>
+        <div class="pp-brand"><strong>Virasat Atlas</strong>Monument passport</div>
+      </header>
+      <section class="pp-main">
+        <figure class="pp-photo" id="pp-photo" style="margin:0"></figure>
+        <div class="pp-desc">
+          <h2>About</h2>
+          <p id="pp-desc"></p>
+          <p class="pp-source" id="pp-source"></p>
+        </div>
+      </section>
+      <section class="pp-cols">
+        <div>
+          <h2>Dates in the archive</h2>
+          <ul class="pp-dates" id="pp-dates"></ul>
+        </div>
+        <div>
+          <h2>Sourced facts</h2>
+          <ul class="pp-facts" id="pp-facts"></ul>
+        </div>
+      </section>
+      <section class="pp-qr" id="pp-qr" aria-label="Open this monument on a phone"></section>
+      <footer class="pp-foot" id="pp-foot"></footer>
+    </article>
+  </main>
+  <script>
+    (function () {
+      var $ = function (id) { return document.getElementById('pp-' + id); };
+      function el(tag, text, cls) { var n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; return n; }
+      function slugify(name) { return String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+      function century(c) { if (c == null) return ''; var n = Math.abs(c), s = n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'; return n + s + ' century' + (c < 0 ? ' BCE' : ''); }
+
+      var ref = new URLSearchParams(location.search).get('site');
+      $('print').addEventListener('click', function () { window.print(); });
+      $('copy').addEventListener('click', function () {
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(location.href).then(function () {
+          $('copy').textContent = 'Link copied';
+          setTimeout(function () { $('copy').textContent = 'Copy link'; }, 1600);
+        }).catch(function () {});
+      });
+
+      function openPassport(slug) {
+        if (!slug) return;
+        location.href = '/passport.html?site=' + encodeURIComponent(slug);
+      }
+
+      fetch('/api/v1/sites?limit=500').then(function (r) { return r.ok ? r.json() : { items: [] }; }).then(function (data) {
+        var items = (data.items || []).slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
+        items.forEach(function (s) {
+          var sl = slugify(s.name);
+          var label = s.name + (s.state ? ' (' + s.state + ')' : '');
+          $('select').append(new Option(label, sl));
+          $('picker-select').append(new Option(label, sl));
+        });
+        if (ref) $('select').value = ref;
+        $('select').addEventListener('change', function () { if (this.value) openPassport(this.value); });
+        $('picker-select').addEventListener('change', function () { $('picker-go').disabled = !this.value; });
+        $('picker-go').addEventListener('click', function () { openPassport($('picker-select').value); });
+
+        var featured = ['Rajwada Palace', 'Rani ki Vav', 'Modhera Sun Temple', 'Khajrana Ganesh Temple', 'Taj Mahal'];
+        var quick = $('quick');
+        var picks = featured.filter(function (name) { return items.some(function (s) { return s.name === name; }); });
+        if (picks.length) {
+          quick.append(el('span', 'Featured:', 'muted'));
+          picks.forEach(function (name) {
+            var btn = el('button', name, 'chip-btn');
+            btn.type = 'button';
+            btn.addEventListener('click', function () { openPassport(slugify(name)); });
+            quick.append(btn);
+          });
+        }
+      }).catch(function () {});
+
+      if (!ref) {
+        $('picker').hidden = false;
+        return;
+      }
+      $('status').hidden = false;
+      fetch('/api/v1/passport/' + encodeURIComponent(ref)).then(function (r) {
+        if (!r.ok) throw new Error('This monument could not be found.');
+        return r.json();
+      }).then(function (p) {
+        document.title = p.name + ': monument passport | Virasat Atlas';
+        $('back').href = '/index.html#state=' + encodeURIComponent((p.state || '').toLowerCase().split(/\s+/).join('-')) + '&site=' + encodeURIComponent(p.slug);
+        $('story').href = '/story.html?site=' + encodeURIComponent(p.slug);
+        $('print').hidden = false;
+        $('story').hidden = false;
+        $('copy').hidden = false;
+
+        $('name').textContent = p.name;
+        $('names').textContent = [p.names.hi, p.names.gu].filter(Boolean).join('  ·  ');
+        $('sub').textContent = [p.district, p.state].filter(Boolean).join(', ');
+        var badges = [];
+        if (p.unesco) badges.push(['UNESCO World Heritage', 'gold']);
+        badges.push([String(p.site_type || '').replace(/-/g, ' ').replace(/^./, function (c) { return c.toUpperCase(); })]);
+        if (p.era) badges.push([p.era]);
+        if (p.century != null) badges.push([century(p.century)]);
+        badges.forEach(function (b) { $('badges').append(el('span', b[0], b[1])); });
+
+        if (p.photo && p.photo.image_url) {
+          var img = el('img'); img.alt = 'Photo of ' + p.name; img.src = p.photo.image_url;
+          $('photo').append(img, el('figcaption', 'Photo: ' + (p.photo.source || 'Wikimedia') + ' (licence on its source page)', 'pp-credit'));
+        } else $('photo').append(el('p', 'No photo found.', 'pp-empty'));
+        $('desc').textContent = p.description || 'No description yet.';
+        if (p.description_source) $('source').textContent = 'Source: ' + p.description_source;
+
+        if (!p.timeline.length) $('dates').append(el('li', 'No dates recorded yet.', 'pp-empty'));
+        p.timeline.slice(0, 6).forEach(function (e) {
+          var li = el('li'); li.append(el('b', (e.approximate && !/^about /.test(e.common_era) ? 'about ' : '') + e.common_era), el('span', e.quote));
+          $('dates').append(li);
+        });
+        if (!p.facts.length) $('facts').append(el('li', 'No approved facts yet.', 'pp-empty'));
+        p.facts.slice(0, 5).forEach(function (f) {
+          var li = el('li', f.statement);
+          li.append(el('span', 'Proof: ' + ({ page: 'page', image: 'scan', slide: 'slide' }[f.unit_kind] || 'page') + ' ' + f.unit_number + (f.source ? ' of ' + f.source : '') + '. Approved by a researcher.', 'pp-proof'));
+          $('facts').append(li);
+        });
+        p.links.forEach(function (l) {
+          var fig = el('figure'); var box = el('div'); box.innerHTML = l.qr;
+          fig.append(box, el('figcaption', l.label));
+          $('qr').append(fig);
+        });
+        $('foot').textContent = 'Made with Virasat Atlas on ' + new Date(p.made_on).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })
+          + '. Every fact links to the original page it was quoted from: ' + p.site_url.replace(/^https?:\/\//, '') + '. Monument data: Wikidata (CC0) and the Virasat Atlas archive.';
+        $('sheet').hidden = false;
+        $('status').hidden = true;
+      }).catch(function (error) {
+        $('status').classList.remove('busy');
+        $('status').textContent = error.message;
+        $('picker').hidden = false;
+      });
+    })();
+  </script>
+</body>
+</html>

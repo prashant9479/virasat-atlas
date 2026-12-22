@@ -1,0 +1,10 @@
+# Copy this file to heritage_inbox.txt in the project folder, replace the examples, then run:
+#   python scripts/import_heritage_batch.py heritage_inbox.txt
+# Header: exact site name | viewpoint label (or "map" for a map embed, or "360" for a single view) | walk=yes / walk=no
+# Then paste the whole <iframe ...> from Google Maps: Share > Embed a map. Leave a blank line between blocks.
+
+Adalaj Stepwell | Entrance | walk=yes
+<iframe src="https://www.google.com/maps/embed?pb=PASTE_HERE" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+Modhera Sun Temple | 360
+<iframe src="https://www.google.com/maps/embed?pb=PASTE_HERE"></iframe>

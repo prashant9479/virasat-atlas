@@ -1,0 +1,1371 @@
+[
+ {
+  "name": "Shahi jamia masjid",
+  "site_type": "mosque",
+  "state": "Andhra Pradesh",
+  "lat": 15.625556,
+  "lng": 77.272222,
+  "century": null,
+  "description": "Mosque of India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Panbari Mosque",
+  "site_type": "mosque",
+  "state": "Assam",
+  "lat": 26.155153,
+  "lng": 90.054756,
+  "century": null,
+  "description": "Mosque of India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Pathar ki Masjid",
+  "site_type": "mosque",
+  "state": "Bihar",
+  "lat": 25.611,
+  "lng": 85.144,
+  "century": 17,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Sher Shah Suri Masjid",
+  "site_type": "mosque",
+  "state": "Bihar",
+  "lat": 25.611,
+  "lng": 85.144,
+  "century": 16,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Safa Masjid",
+  "site_type": "mosque",
+  "state": "Goa",
+  "lat": 15.406316,
+  "lng": 74.00012,
+  "century": null,
+  "description": "Mosque in Goa. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Ambapur Stepwell",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 23.15203,
+  "lng": 72.61096,
+  "century": null,
+  "description": "Stepwell in Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Amritavarshini Vav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 23.02495,
+  "lng": 72.5972,
+  "century": 18,
+  "description": "Stepwell near the Panchkuva Darwaja in Ahmedabad, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Bai Harir Stepwell",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 23.0407,
+  "lng": 72.605442,
+  "century": 15,
+  "description": "Stepwell in Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Borsad Stepwell",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 22.411111,
+  "lng": 72.901111,
+  "century": null,
+  "description": "Stepwell in Borsad, Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Boter Kothani Vav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 23.603431,
+  "lng": 72.401489,
+  "century": null,
+  "description": "Stepwell in Mehsana, Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Brahma Vav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 24.038611,
+  "lng": 73.048056,
+  "century": null,
+  "description": "Stepwell in Khedbrahma, Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Hampar Vav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 22.907222,
+  "lng": 71.57,
+  "century": null,
+  "description": "State protected monument of Gujarat. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Jama Masjid, Champaner",
+  "site_type": "mosque",
+  "state": "Gujarat",
+  "lat": 22.4859,
+  "lng": 73.5371,
+  "century": null,
+  "description": "Mosque in Champaner, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Jethabhai's Stepwell",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 22.9745,
+  "lng": 72.6034,
+  "century": null,
+  "description": "Stepwell in Ahmedabad, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Madhavav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 22.709364,
+  "lng": 71.674411,
+  "century": null,
+  "description": "Stepwell in Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Mata Bhavani's Stepwell",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 23.0443,
+  "lng": 72.6068,
+  "century": null,
+  "description": "Stepwell in Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Matri Vav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 23.072222,
+  "lng": 71.354167,
+  "century": null,
+  "description": "Stepwell in Surendranagar district, Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Mithi Vav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 24.16881,
+  "lng": 72.44352,
+  "century": null,
+  "description": "Stepwell in Palanpur, Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Navghan Kuvo",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 21.523889,
+  "lng": 70.469167,
+  "century": null,
+  "description": "Stepwell in Uparkot Fort, Junagadh, Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Ra Khengar Vav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 21.491745,
+  "lng": 70.383308,
+  "century": null,
+  "description": "Stepwell in Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Sarkhej Roza",
+  "site_type": "mosque",
+  "state": "Gujarat",
+  "lat": 22.992136,
+  "lng": 72.504573,
+  "century": 15,
+  "description": "Mosque and tomb complex in Ahmedabad, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Sidi Bashir Mosque",
+  "site_type": "mosque",
+  "state": "Gujarat",
+  "lat": 23.0277,
+  "lng": 72.6012,
+  "century": 15,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Vanarashi Vav",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 21.543883,
+  "lng": 72.124233,
+  "century": null,
+  "description": "Stepwell in Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Vav, Modhera",
+  "site_type": "stepwell",
+  "state": "Gujarat",
+  "lat": 23.582622,
+  "lng": 72.136998,
+  "century": 10,
+  "description": "Stepwell in Gujarat, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Baoli Ghaus Ali Shah",
+  "site_type": "stepwell",
+  "state": "Haryana",
+  "lat": 28.450183,
+  "lng": 76.826,
+  "century": null,
+  "description": "Stepwell in Farrukhnagar, Haryana, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Choron ki Baoli",
+  "site_type": "stepwell",
+  "state": "Haryana",
+  "lat": 28.959833,
+  "lng": 76.297433,
+  "century": null,
+  "description": "Stepwell in Maham, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Kabuli Bagh Mosque with enclosure wall",
+  "site_type": "mosque",
+  "state": "Haryana",
+  "lat": 29.396033,
+  "lng": 76.989366,
+  "century": 16,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Jama Masjid Gulbarga",
+  "site_type": "mosque",
+  "state": "Karnataka",
+  "lat": 17.3405,
+  "lng": 76.831111,
+  "century": 14,
+  "description": "Mosque of Sultanate Age in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Jama Masjid, Bijapur",
+  "site_type": "mosque",
+  "state": "Karnataka",
+  "lat": 16.822,
+  "lng": 75.729,
+  "century": 16,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Masjid-i-Ala",
+  "site_type": "mosque",
+  "state": "Karnataka",
+  "lat": 12.422425,
+  "lng": 76.688952,
+  "century": null,
+  "description": "Mosque in Mandya, Karnataka, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Cheraman Juma Masjid",
+  "site_type": "mosque",
+  "state": "Kerala",
+  "lat": 10.212854,
+  "lng": 76.202091,
+  "century": null,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Malik Dinar Mosque",
+  "site_type": "mosque",
+  "state": "Kerala",
+  "lat": 12.4849,
+  "lng": 74.989,
+  "century": null,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Palayam Juma Masjid",
+  "site_type": "mosque",
+  "state": "Kerala",
+  "lat": 8.503592,
+  "lng": 76.950547,
+  "century": null,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Shahre Mubarak Grand Masjid",
+  "site_type": "mosque",
+  "state": "Kerala",
+  "lat": 11.235,
+  "lng": 75.805,
+  "century": null,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Taj-ul-Masajid",
+  "site_type": "mosque",
+  "state": "Madhya Pradesh",
+  "lat": 23.2629,
+  "lng": 77.3928,
+  "century": 19,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Baramotichi Vihir",
+  "site_type": "stepwell",
+  "state": "Maharashtra",
+  "lat": 17.772627,
+  "lng": 74.007559,
+  "century": null,
+  "description": "Stepwell in Satara district, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Jama Masjid, Mumbai",
+  "site_type": "mosque",
+  "state": "Maharashtra",
+  "lat": 18.9491,
+  "lng": 72.8322,
+  "century": null,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Madina Mosque, Shillong",
+  "site_type": "mosque",
+  "state": "Meghalaya",
+  "lat": 25.567083,
+  "lng": 91.877917,
+  "century": null,
+  "description": "Mosque in Shillong, Meghalaya, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Moorish Mosque, Kapurthala",
+  "site_type": "mosque",
+  "state": "Punjab",
+  "lat": 31.369,
+  "lng": 75.381,
+  "century": 20,
+  "description": "Mosque in Punjab, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Mubarak Mosque",
+  "site_type": "mosque",
+  "state": "Punjab",
+  "lat": 31.818303,
+  "lng": 75.377011,
+  "century": null,
+  "description": "Mosque in Qadian, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Adhai Din Ka Jhonpra",
+  "site_type": "mosque",
+  "state": "Rajasthan",
+  "lat": 26.455167,
+  "lng": 74.625033,
+  "century": 12,
+  "description": "Oldest mosque in the north of the Indian subcontinent. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Birkha Bawari",
+  "site_type": "stepwell",
+  "state": "Rajasthan",
+  "lat": 26.280036,
+  "lng": 73.051864,
+  "century": 21,
+  "description": "Stepwell in Jodhpur, Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Chand Baori",
+  "site_type": "stepwell",
+  "state": "Rajasthan",
+  "lat": 27.007292,
+  "lng": 76.606392,
+  "century": null,
+  "description": "Stepwell in Abhaneri, Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Hadi Rani Ki Baori",
+  "site_type": "stepwell",
+  "state": "Rajasthan",
+  "lat": 26.020386,
+  "lng": 75.478697,
+  "century": null,
+  "description": "Stepwell in Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Nagar Sagar Kund",
+  "site_type": "stepwell",
+  "state": "Rajasthan",
+  "lat": 25.442197,
+  "lng": 75.639764,
+  "century": null,
+  "description": "Twin stepwells in Bundi, Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Raniji ki Baori",
+  "site_type": "stepwell",
+  "state": "Rajasthan",
+  "lat": 25.440194,
+  "lng": 75.639444,
+  "century": null,
+  "description": "Noted stepwell situated in Bundi town in Rajasthan state in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Toor Ji Ka Jhalra",
+  "site_type": "stepwell",
+  "state": "Rajasthan",
+  "lat": 26.297028,
+  "lng": 73.023056,
+  "century": null,
+  "description": "Stepwell in Jodhpur, Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Begumpur Mosque, Dindigul",
+  "site_type": "mosque",
+  "state": "Tamil Nadu",
+  "lat": 10.356709,
+  "lng": 77.965461,
+  "century": null,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Kazimar Big Mosque",
+  "site_type": "mosque",
+  "state": "Tamil Nadu",
+  "lat": 9.91275,
+  "lng": 78.1142,
+  "century": null,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Thousand Lights Mosque",
+  "site_type": "mosque",
+  "state": "Tamil Nadu",
+  "lat": 13.055,
+  "lng": 80.255,
+  "century": 19,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Bansilalpet Stepwell",
+  "site_type": "stepwell",
+  "state": "Telangana",
+  "lat": 17.430613,
+  "lng": 78.493153,
+  "century": null,
+  "description": "Stepwell in Hyderabad. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Charminar",
+  "site_type": "mosque",
+  "state": "Telangana",
+  "lat": 17.361607,
+  "lng": 78.474657,
+  "century": 16,
+  "description": "Mosque in Hyderabad, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Hayat Bakshi Mosque",
+  "site_type": "mosque",
+  "state": "Telangana",
+  "lat": 17.395,
+  "lng": 78.396111,
+  "century": 17,
+  "description": "Mosque in Qutb Shahi tombs, near Golconda, Hyderabad, Telangana, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Kulsum Begum Masjid",
+  "site_type": "mosque",
+  "state": "Telangana",
+  "lat": 17.375204,
+  "lng": 78.443318,
+  "century": null,
+  "description": "Mosque in the Karwan locality of Hyderabad, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Mecca Masjid",
+  "site_type": "mosque",
+  "state": "Telangana",
+  "lat": 17.360556,
+  "lng": 78.473333,
+  "century": 17,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Spanish Mosque",
+  "site_type": "mosque",
+  "state": "Telangana",
+  "lat": 17.443811,
+  "lng": 78.472616,
+  "century": null,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Alamgir Mosque",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 25.31527,
+  "lng": 83.01774,
+  "century": null,
+  "description": "Mosque in Varanasi, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Atala Masjid, Jaunpur",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 25.7525,
+  "lng": 82.690278,
+  "century": 12,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Babri Masjid",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 26.795556,
+  "lng": 82.194444,
+  "century": 16,
+  "description": "Mosque in Ayodhya, Uttar Pradesh, India (1527-1992). Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Gyanvapi Mosque",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 25.31125,
+  "lng": 83.01043,
+  "century": 17,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Jama Masjid",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 27.181944,
+  "lng": 78.016111,
+  "century": null,
+  "description": "Mosque in Agra, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Jama Masjid, Fatehpur Sikri",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 27.09461,
+  "lng": 77.66207,
+  "century": 16,
+  "description": "16th-century mosque in Uttar Pradesh, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Jama Masjid, Jaunpur",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 25.759072,
+  "lng": 82.685022,
+  "century": 15,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Moti Masjid",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 27.18034,
+  "lng": 78.02169,
+  "century": null,
+  "description": "Mosque in Agra, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Nagina Masjid",
+  "site_type": "mosque",
+  "state": "Uttar Pradesh",
+  "lat": 27.17938,
+  "lng": 78.02258,
+  "century": 17,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Adina Mosque",
+  "site_type": "mosque",
+  "state": "West Bengal",
+  "lat": 25.152557,
+  "lng": 88.164238,
+  "century": 14,
+  "description": "Mosque in West Bengal, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Nakhoda Masjid",
+  "site_type": "mosque",
+  "state": "West Bengal",
+  "lat": 22.576389,
+  "lng": 88.355833,
+  "century": 20,
+  "description": "Mosque in India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Sayyid Jamaluddin Mosque",
+  "site_type": "mosque",
+  "state": "West Bengal",
+  "lat": 22.960417,
+  "lng": 88.369797,
+  "century": null,
+  "description": "Mosque in Hooghly, West Bengal, India. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Tipu Sultan Mosque",
+  "site_type": "mosque",
+  "state": "West Bengal",
+  "lat": 22.565518,
+  "lng": 88.352093,
+  "century": 19,
+  "description": "Mosque in Kolkata. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "themes": [],
+  "unesco": false
+ },
+ {
+  "name": "Humayun's Tomb",
+  "site_type": "mausoleum",
+  "state": "Delhi",
+  "lat": 28.593264,
+  "lng": 77.250602,
+  "century": 16,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "Tomb of the Mughal Emperor Humayun in Delhi, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Bibi Ka Maqbara",
+  "site_type": "mausoleum",
+  "state": "Maharashtra",
+  "lat": 19.901389,
+  "lng": 75.320833,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "Tomb in Chhatrapati Sambhajinagar, Maharashtra. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Agra Fort",
+  "site_type": "fort",
+  "state": "Uttar Pradesh",
+  "lat": 27.179583,
+  "lng": 78.021297,
+  "century": 16,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "UNESCO World Heritage Site. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Jaisalmer Fort",
+  "site_type": "fort",
+  "state": "Rajasthan",
+  "lat": 26.9127,
+  "lng": 70.9126,
+  "century": 12,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "Fort in Jaisalmer, Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Kumbhalgarh",
+  "site_type": "fort",
+  "state": "Rajasthan",
+  "lat": 25.149167,
+  "lng": 73.581111,
+  "century": 16,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "Fort in Rajsamand District, Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Golconda Fort",
+  "site_type": "fort",
+  "state": "Telangana",
+  "lat": 17.383309,
+  "lng": 78.401053,
+  "century": 1,
+  "themes": [],
+  "unesco": false,
+  "description": "Fort in Telangana, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Daulatabad Fort",
+  "site_type": "fort",
+  "state": "Maharashtra",
+  "lat": 19.944543,
+  "lng": 75.217187,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "12th-century fortified citadel in Maharashtra, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Raigad Fort",
+  "site_type": "fort",
+  "state": "Maharashtra",
+  "lat": 18.235352,
+  "lng": 73.445463,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "Hill fort in Maharashtra, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Lake Palace",
+  "site_type": "palace",
+  "state": "Rajasthan",
+  "lat": 24.57507,
+  "lng": 73.68022,
+  "century": 18,
+  "themes": [],
+  "unesco": false,
+  "description": "Former palace, today hotel on the Jag Niwas island in Lake Pichola, Udaipur, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Padmanabhapuram Palace",
+  "site_type": "palace",
+  "state": "Tamil Nadu",
+  "lat": 8.250916,
+  "lng": 77.326702,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "Palace in Travancore. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Kandariya Mahadeva Temple",
+  "site_type": "temple",
+  "state": "Madhya Pradesh",
+  "lat": 24.852972,
+  "lng": 79.91956,
+  "century": null,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "The largest historic temple in Khajuraho (11th century). Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Meenakshi Temple",
+  "site_type": "temple",
+  "state": "Tamil Nadu",
+  "lat": 9.919722,
+  "lng": 78.119444,
+  "century": 12,
+  "themes": [],
+  "unesco": false,
+  "description": "Historic Hindu temple in Madurai, Tamil Nadu, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Harmandir Sahib",
+  "site_type": "temple",
+  "state": "Punjab",
+  "lat": 31.62,
+  "lng": 74.876667,
+  "century": 16,
+  "themes": [],
+  "unesco": false,
+  "description": "Sikh religious site in Amritsar, Punjab, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Lotus Temple",
+  "site_type": "temple",
+  "state": "Delhi",
+  "lat": 28.553325,
+  "lng": 77.2586,
+  "century": 20,
+  "themes": [],
+  "unesco": false,
+  "description": "Bahá'í House of Worship in Delhi, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Ramanathaswamy Temple",
+  "site_type": "temple",
+  "state": "Tamil Nadu",
+  "lat": 9.288106,
+  "lng": 79.317282,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "Hindu temple in Rameswaram island in the state of Tamil Nadu, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Kashi Vishwanath Temple",
+  "site_type": "temple",
+  "state": "Uttar Pradesh",
+  "lat": 25.310775,
+  "lng": 83.010614,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "Hindu temple in Varanasi, Uttar Pradesh, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Dilwara Temple",
+  "site_type": "temple",
+  "state": "Rajasthan",
+  "lat": 24.609306,
+  "lng": 72.723056,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "Group of Svetambara Jain temples in Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Qutb Minar",
+  "site_type": "memorial",
+  "state": "Delhi",
+  "lat": 28.524355,
+  "lng": 77.185248,
+  "century": null,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "Minaret in the Mehrauli area of Delhi, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "India Gate",
+  "site_type": "memorial",
+  "state": "Delhi",
+  "lat": 28.612864,
+  "lng": 77.229306,
+  "century": 20,
+  "themes": [],
+  "unesco": false,
+  "description": "Triumphal arch in New Delhi. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Raj Ghat",
+  "site_type": "memorial",
+  "state": "Delhi",
+  "lat": 28.64055,
+  "lng": 77.249433,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "Memorial dedicated to Mahatma Gandhi in Delhi, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Jama Masjid, Delhi",
+  "site_type": "mosque",
+  "state": "Delhi",
+  "lat": 28.650833,
+  "lng": 77.233056,
+  "century": 17,
+  "themes": [],
+  "unesco": false,
+  "description": "Mosque in Delhi, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Fatehpur Sikri",
+  "site_type": "palace",
+  "state": "Uttar Pradesh",
+  "lat": 27.091111,
+  "lng": 77.661111,
+  "century": 16,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "Town in Agra District, Uttar Pradesh, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Taj Mahal",
+  "site_type": "mausoleum",
+  "state": "Uttar Pradesh",
+  "lat": 27.175,
+  "lng": 78.041944,
+  "century": null,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "Marble mausoleum in Agra, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Akbar's Tomb",
+  "site_type": "mausoleum",
+  "state": "Uttar Pradesh",
+  "lat": 27.220556,
+  "lng": 77.950556,
+  "century": 17,
+  "themes": [],
+  "unesco": false,
+  "description": "Mughal emperor Akbar's tomb in Sikandra, Agra. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Amber Fort",
+  "site_type": "fort",
+  "state": "Rajasthan",
+  "lat": 26.9859,
+  "lng": 75.8507,
+  "century": 16,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "Fort and palace in Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Chittorgarh Fort",
+  "site_type": "fort",
+  "state": "Rajasthan",
+  "lat": 24.887222,
+  "lng": 74.646944,
+  "century": null,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "Historic fort in Rajasthan, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Gwalior Fort",
+  "site_type": "fort",
+  "state": "Madhya Pradesh",
+  "lat": 26.21251,
+  "lng": 78.16314,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "Protected monuments part of Gwalior Fort. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Kangra Fort",
+  "site_type": "fort",
+  "state": "Himachal Pradesh",
+  "lat": 32.087556,
+  "lng": 76.256278,
+  "century": null,
+  "themes": [],
+  "unesco": false,
+  "description": "One of the largest historic forts in the Himalayas. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Konark Sun Temple",
+  "site_type": "temple",
+  "state": "Odisha",
+  "lat": 19.887444,
+  "lng": 86.094596,
+  "century": 13,
+  "themes": [
+   "unesco"
+  ],
+  "unesco": true,
+  "description": "13th century Surya Temple and UNESCO world heritage site in Odisha, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Lingaraja Temple",
+  "site_type": "temple",
+  "state": "Odisha",
+  "lat": 20.238333,
+  "lng": 85.833611,
+  "century": 10,
+  "themes": [],
+  "unesco": false,
+  "description": "Shiva Temple in Bhubaneswar. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Gateway of India",
+  "site_type": "memorial",
+  "state": "Maharashtra",
+  "lat": 18.921836,
+  "lng": 72.834705,
+  "century": 20,
+  "themes": [],
+  "unesco": false,
+  "description": "Monument in Mumbai, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Buland Darwaza",
+  "site_type": "memorial",
+  "state": "Uttar Pradesh",
+  "lat": 27.09419,
+  "lng": 77.66285,
+  "century": 16,
+  "themes": [],
+  "unesco": false,
+  "description": "Monumental gate in Fatehpur Sikri, India. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Rajwada Palace",
+  "site_type": "palace",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.71802,
+  "lng": 75.85476,
+  "century": 18,
+  "themes": [
+   "royalty",
+   "stone-carving",
+   "living-craft"
+  ],
+  "unesco": false,
+  "description": "Historic seven-storey palace of the Holkar dynasty in Indore, Madhya Pradesh. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "folklore": "Indore tradition holds that Devi Ahilyabai Holkar held public audiences at Rajwada and kept secret passages linking the palace complex to outer retreats."
+ },
+ {
+  "name": "Lal Bagh Palace",
+  "site_type": "palace",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.7001,
+  "lng": 75.8471,
+  "century": 19,
+  "themes": [
+   "royalty",
+   "stone-carving"
+  ],
+  "unesco": false,
+  "description": "Holkar-era neoclassical palace on the bank of the Khan river in Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Krishnapura Chhatris",
+  "site_type": "mausoleum",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.71864,
+  "lng": 75.858,
+  "century": 19,
+  "themes": [
+   "royalty",
+   "stone-carving",
+   "water-architecture"
+  ],
+  "unesco": false,
+  "description": "Royal Maratha-style cenotaphs of the Holkar rulers on the Khan river in Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Chhatri Bagh",
+  "site_type": "mausoleum",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.7102,
+  "lng": 75.8501,
+  "century": 18,
+  "themes": [
+   "royalty",
+   "stone-carving",
+   "water-architecture"
+  ],
+  "unesco": false,
+  "description": "Quiet riverside garden of early Holkar royal cenotaphs along the Saraswati river in Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Kanch Mandir",
+  "site_type": "temple",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Colonial",
+  "lat": 22.7145,
+  "lng": 75.852,
+  "century": 20,
+  "themes": [
+   "stone-carving",
+   "pilgrimage",
+   "living-craft"
+  ],
+  "unesco": false,
+  "description": "Glass-inlaid Jain temple on Hukumchand Marg in Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Gandhi Hall, Indore",
+  "site_type": "memorial",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Colonial",
+  "lat": 22.72023,
+  "lng": 75.86688,
+  "century": 20,
+  "themes": [
+   "stone-carving",
+   "royalty"
+  ],
+  "unesco": false,
+  "description": "Indo-Gothic sandstone civic hall (formerly King Edward Hall) in Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Bada Ganpati Temple",
+  "site_type": "temple",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Colonial",
+  "lat": 22.72095,
+  "lng": 75.84104,
+  "century": 19,
+  "themes": [
+   "pilgrimage",
+   "living-craft"
+  ],
+  "unesco": false,
+  "description": "19th-century temple in Malharganj, Indore, known for its 25-foot Ganesha idol. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Khajrana Ganesh Temple",
+  "site_type": "temple",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.7312,
+  "lng": 75.9081,
+  "century": 18,
+  "themes": [
+   "pilgrimage",
+   "royalty"
+  ],
+  "unesco": false,
+  "description": "18th-century Ganesha temple in Indore built under Devi Ahilyabai Holkar. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Gomatgiri",
+  "site_type": "temple",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Modern",
+  "lat": 22.7455,
+  "lng": 75.7731,
+  "century": 20,
+  "themes": [
+   "pilgrimage",
+   "stone-carving"
+  ],
+  "unesco": false,
+  "description": "Hilltop Jain pilgrimage complex with a 21-foot monolithic Bahubali statue in Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Phooti Kothi",
+  "site_type": "palace",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.6835,
+  "lng": 75.8295,
+  "century": 19,
+  "themes": [
+   "royalty",
+   "folklore"
+  ],
+  "unesco": false,
+  "description": "Unfinished late 19th-century Holkar palace near Sirpur in southwest Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "folklore": "Called the broken palace because its roof was never built, Phooti Kothi is surrounded by local tales of British suspicion and sudden abandonment in 1902."
+ },
+ {
+  "name": "Sukhniwas Palace",
+  "site_type": "palace",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.66917,
+  "lng": 75.8025,
+  "century": 19,
+  "themes": [
+   "royalty",
+   "water-architecture",
+   "folklore"
+  ],
+  "unesco": false,
+  "description": "Secluded 1893 Holkar summer retreat beside Sukhniwas Lake in Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "folklore": "Local oral tradition claims an underground escape tunnel once connected Sukhniwas Palace directly to Rajwada in old Indore."
+ },
+ {
+  "name": "Deoguradia Shiva Temple",
+  "site_type": "temple",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Paramara / Maratha",
+  "lat": 22.671,
+  "lng": 75.925,
+  "century": 10,
+  "themes": [
+   "pilgrimage",
+   "water-architecture",
+   "stone-carving",
+   "folklore"
+  ],
+  "unesco": false,
+  "description": "Ancient sunken Shiva shrine (Gutkeshwar Mahadev) on a hillock in southeast Indore, rebuilt by Devi Ahilyabai Holkar. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "folklore": "Tradition identifies the hillock as Garuda Tirtha, where Garuda's penance brought forth a perennial spring that still flows through a stone Gomukh onto the Shivalinga."
+ },
+ {
+  "name": "Ralamandal Hunting Lodge",
+  "site_type": "palace",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.6495,
+  "lng": 75.91801,
+  "century": 20,
+  "themes": [
+   "royalty"
+  ],
+  "unesco": false,
+  "description": "1905 Holkar hilltop hunting lodge (Shikargah) inside Ralamandal Wildlife Sanctuary, Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher."
+ },
+ {
+  "name": "Kajligarh Fort",
+  "site_type": "fort",
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "era": "Princely/Maratha",
+  "lat": 22.53367,
+  "lng": 75.94951,
+  "century": 18,
+  "themes": [
+   "royalty",
+   "water-architecture",
+   "folklore"
+  ],
+  "unesco": false,
+  "description": "Hidden 18th-century Holkar forest watchpost and stone gateway in the Simrol gorges near Indore. Imported from Wikidata (CC0); not yet reviewed by a researcher.",
+  "folklore": "Tucked beside deep monsoon ravines, the ruined outpost hides the small cave shrine of Kajligarh Mahadev above the old Malwa-Nimar caravan route."
+ }
+]

@@ -1,0 +1,2 @@
+# Optional remote draft provider. Local extraction does not need this package.
+adaption==0.16.0

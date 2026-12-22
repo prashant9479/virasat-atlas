@@ -1,0 +1,546 @@
+{
+  "Rani ki Vav": {
+    "lat": 23.8589,
+    "lng": 72.1017,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794410014721!6m8!1m7!1sMgIqtB7YuqfbFgbEs-VtIQ!2m2!1d23.85889493913661!2d72.10160236303071!3f322.0988408954262!4f-16.76570874053104!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "verified": "2026-11-11",
+    "verified_by": "Supplied by the project owner; coordinates checked against the site record (10 m away)",
+    "attribution": "Street View imagery and map data © Google"
+  },
+  "Jama Masjid, Ahmedabad": {
+    "lat": 23.0238,
+    "lng": 72.5872,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417087628!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ0w0SlRiWEE.!2m2!1d23.02387496660229!2d72.58710000322233!3f59.88746!4f0.11253999999999564!5f0.7820865974627469",
+    "street_views": [
+      {
+        "label": "Inside",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417087628!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ0w0SlRiWEE.!2m2!1d23.02387496660229!2d72.58710000322233!3f59.88746!4f0.11253999999999564!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "has_360": true,
+    "has_walk": null,
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed",
+    "attribution": "Street View imagery and map data © Google"
+  },
+  "Amritavarshini Vav": {
+    "lat": 23.02495,
+    "lng": 72.5972,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794418105679!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGp3cC1tcEFF!2m2!1d23.02502393105675!2d72.59709733825062!3f319.9415427654853!4f8.536954067476344!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street-level photos via Mapillary, CC BY-SA 4.0",
+    "street_views": [
+      {
+        "label": "Inside (narrow)",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794418105679!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGp3cC1tcEFF!2m2!1d23.02502393105675!2d72.59709733825062!3f319.9415427654853!4f8.536954067476344!5f0.7820865974627469",
+        "has_walk": null
+      },
+      {
+        "label": "At the site",
+        "provider": "mapillary",
+        "image_key": "519364060713285",
+        "lat": 23.025066331177,
+        "lng": 72.597488231077,
+        "has_walk": null,
+        "attribution": "360° photo by skysign via Mapillary, CC BY-SA 4.0. Taken about 32 m from the monument."
+      },
+      {
+        "label": "At the site",
+        "provider": "mapillary",
+        "image_key": "878649210591860",
+        "lat": 23.024684413633,
+        "lng": 72.597660943183,
+        "has_walk": null,
+        "attribution": "360° photo by skysign via Mapillary, CC BY-SA 4.0. Taken about 56 m from the monument."
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Bhadra Fort": {
+    "lat": 23.0236,
+    "lng": 72.5811,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417774663!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJREVpNVRCUkE.!2m2!1d23.02400705878638!2d72.58078830052314!3f167.65479!4f21.050659999999993!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Gate",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417774663!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJREVpNVRCUkE.!2m2!1d23.02400705878638!2d72.58078830052314!3f167.65479!4f21.050659999999993!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Sabarmati Ashram": {
+    "lat": 23.0607,
+    "lng": 72.5807,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794419965019!6m8!1m7!1sGMXM9yYTHpQAAARCXxCaqA!2m2!1d23.05979988482388!2d72.5807638439551!3f0!4f20!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street-level photos via Mapillary, CC BY-SA 4.0",
+    "street_views": [
+      {
+        "label": "Grounds",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794419965019!6m8!1m7!1sGMXM9yYTHpQAAARCXxCaqA!2m2!1d23.05979988482388!2d72.5807638439551!3f0!4f20!5f0.7820865974627469",
+        "has_walk": null
+      },
+      {
+        "label": "At the site",
+        "provider": "mapillary",
+        "image_key": "1218043275988864",
+        "lat": 23.06085237559,
+        "lng": 72.58026982982,
+        "has_walk": null,
+        "attribution": "360° photo by skysign via Mapillary, CC BY-SA 4.0. Taken about 47 m from the monument."
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Adalaj Stepwell": {
+    "lat": 23.1664,
+    "lng": 72.5805,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794416580384!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQzZ0cW5GWVE.!2m2!1d23.16670802525183!2d72.58022697206955!3f1.7877814!4f10.691315000000003!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": false,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Inside",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794416580384!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQzZ0cW5GWVE.!2m2!1d23.16670802525183!2d72.58022697206955!3f1.7877814!4f10.691315000000003!5f0.7820865974627469",
+        "has_walk": false
+      },
+      {
+        "label": "Gate",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794509544345!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRDRzLWUyM3dF!2m2!1d23.16671623122942!2d72.58015215826576!3f280!4f0!5f0.7820865974627469",
+        "has_walk": false
+      },
+      {
+        "label": "Main staircase",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794509583704!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRHk0X1d1bFFF!2m2!1d23.16667597681461!2d72.58003438739695!3f183.82637!4f10.016075!5f0.7820865974627469",
+        "has_walk": false
+      },
+      {
+        "label": "Well shaft",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794509495744!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRDQwWVNvY0E.!2m2!1d23.1667867837132!2d72.58015206801991!3f351.85532!4f0.2250800000000055!5f0.7820865974627469",
+        "has_walk": false
+      }
+    ],
+    "verified": "2026-11-13",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Modhera Sun Temple": {
+    "lat": 23.5838,
+    "lng": 72.1327,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794416956958!6m8!1m7!1sCAoSHENJQUJJaEEzODlhM2ZUZWZmbjlKU3ZFXzNZRFo.!2m2!1d23.58358888445192!2d72.13297630569113!3f141.88747!4f0.11253999999999564!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Inside",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794416956958!6m8!1m7!1sCAoSHENJQUJJaEEzODlhM2ZUZWZmbjlKU3ZFXzNZRFo.!2m2!1d23.58358888445192!2d72.13297630569113!3f141.88747!4f0.11253999999999564!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Sidi Saiyyed Mosque": {
+    "lat": 23.0269,
+    "lng": 72.5811,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417049212!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRHE4X1huUHc.!2m2!1d23.02671767945463!2d72.58097506224499!3f26.86679!4f20.581609999999998!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Front",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417049212!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRHE4X1huUHc.!2m2!1d23.02671767945463!2d72.58097506224499!3f26.86679!4f20.581609999999998!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Sarkhej Roza": {
+    "lat": 22.992136,
+    "lng": 72.504573,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417138942!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ2t4SldWWnc.!2m2!1d22.99330329819527!2d72.50550841604083!3f10.655948999999964!4f19.807075999999995!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Pavilion",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417138942!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ2t4SldWWnc.!2m2!1d22.99330329819527!2d72.50550841604083!3f10.655948999999964!4f19.807075999999995!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Somnath Temple": {
+    "lat": 20.888,
+    "lng": 70.4014,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417630685!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREIycnpiOEFF!2m2!1d20.88801693129391!2d70.40100223500552!3f340!4f0!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Aerial",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417630685!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREIycnpiOEFF!2m2!1d20.88801693129391!2d70.40100223500552!3f340!4f0!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Dwarkadhish Temple": {
+    "lat": 22.2379,
+    "lng": 68.9676,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417406923!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VsTHlNaEFF!2m2!1d22.23769206287698!2d68.96731946910081!3f80!4f20!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Inside",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417406923!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VsTHlNaEFF!2m2!1d22.23769206287698!2d68.96731946910081!3f80!4f20!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Champaner-Pavagadh Archaeological Park": {
+    "lat": 22.4833,
+    "lng": 73.5333,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417708327!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRDR5NFhrMUFF!2m2!1d22.48359998522032!2d73.5318333232373!3f193.8521!4f21.945335!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Saher ki Masjid",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417708327!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRDR5NFhrMUFF!2m2!1d22.48359998522032!2d73.5318333232373!3f193.8521!4f21.945335!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Lothal": {
+    "lat": 22.5214,
+    "lng": 72.2494,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417890643!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGV5T2FPemdF!2m2!1d22.52285743645783!2d72.24936005516265!3f20!4f0!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Dock",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417890643!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGV5T2FPemdF!2m2!1d22.52285743645783!2d72.24936005516265!3f20!4f0!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Adi Kadi Vav": {
+    "lat": 21.5266,
+    "lng": 70.4713,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417940814!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0U2TVAwekFF!2m2!1d21.52633619309697!2d70.47138434212711!3f220!4f10!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Steps",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417940814!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0U2TVAwekFF!2m2!1d21.52633619309697!2d70.47138434212711!3f220!4f10!5f0.7820865974627469",
+        "has_walk": null
+      },
+      {
+        "label": "Upper level",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794509687544!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0U2TVBaOEFF!2m2!1d21.52690210928813!2d70.4718160704024!3f214.30547!4f5.401929999999993!5f0.7820865974627469",
+        "has_walk": false
+      }
+    ],
+    "verified": "2026-11-13",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Aina Mahal": {
+    "lat": 23.2553,
+    "lng": 69.6688,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794417983804!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRHV5TWVBV2c.!2m2!1d23.2546208230996!2d69.66861362932049!3f330.74597!4f19.694534000000004!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Front",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794417983804!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRHV5TWVBV2c.!2m2!1d23.2546208230996!2d69.66861362932049!3f330.74597!4f19.694534000000004!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Ambapur Stepwell": {
+    "lat": 23.15203,
+    "lng": 72.61096,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794418030287!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ0sxXy11Rnc.!2m2!1d23.15160890707011!2d72.61079873556545!3f0!4f0!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Inside",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794418030287!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ0sxXy11Rnc.!2m2!1d23.15160890707011!2d72.61079873556545!3f0!4f0!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Bai Harir Stepwell": {
+    "lat": 23.0407,
+    "lng": 72.605442,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794418163977!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ2t4S1dqMEFF!2m2!1d23.04074220522237!2d72.60546100108046!3f80!4f10!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Steps",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794418163977!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ2t4S1dqMEFF!2m2!1d23.04074220522237!2d72.60546100108046!3f80!4f10!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Hampar Vav": {
+    "lat": 22.907222,
+    "lng": 71.57,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794418643492!6m8!1m7!1sZXTd6h5jDhrIS6f6u-K_xA!2m2!1d22.90720081092543!2d71.56997238195503!3f59.04423!4f0!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Pavilion",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794418643492!6m8!1m7!1sZXTd6h5jDhrIS6f6u-K_xA!2m2!1d22.90720081092543!2d71.56997238195503!3f59.04423!4f0!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Jama Masjid, Champaner": {
+    "lat": 22.4859,
+    "lng": 73.5371,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794418958768!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREJzOXJEa2dF!2m2!1d22.48588094303265!2d73.53766063066186!3f3.318328!4f13.504819999999995!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Inside",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794418958768!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREJzOXJEa2dF!2m2!1d22.48588094303265!2d73.53766063066186!3f3.318328!4f13.504819999999995!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Laxmi Vilas Palace": {
+    "lat": 22.2939,
+    "lng": 73.1914,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794419064695!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ1c2TVQtNkFF!2m2!1d22.29359926903131!2d73.19190742238!3f190.01877!4f16.435270000000003!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Front lawn",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794419064695!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ1c2TVQtNkFF!2m2!1d22.29359926903131!2d73.19190742238!3f190.01877!4f16.435270000000003!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Mahabat Maqbara": {
+    "lat": 21.5272,
+    "lng": 70.46,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794419143405!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ2NsX2lndFFF!2m2!1d21.52719779273955!2d70.46016300562263!3f342.47656!4f14.971855000000005!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Courtyard",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794419143405!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ2NsX2lndFFF!2m2!1d21.52719779273955!2d70.46016300562263!3f342.47656!4f14.971855000000005!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Matri Vav": {
+    "lat": 23.072222,
+    "lng": 71.354167,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794419236814!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VwLVRGd0FF!2m2!1d23.07212421804642!2d71.35431286268611!3f280!4f10!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Inside",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794419236814!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VwLVRGd0FF!2m2!1d23.07212421804642!2d71.35431286268611!3f280!4f10!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Navghan Kuvo": {
+    "lat": 21.523889,
+    "lng": 70.469167,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794419485029!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ00tSmU4cWdF!2m2!1d21.52382379678254!2d70.47144971425462!3f78.8971!4f0!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Inside (rock wall)",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794419485029!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ00tSmU4cWdF!2m2!1d21.52382379678254!2d70.47144971425462!3f78.8971!4f0!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Prag Mahal": {
+    "lat": 23.2548,
+    "lng": 69.6683,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794419812527!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQzFrc3F3UlE.!2m2!1d23.25463123135847!2d69.66849090573531!3f359.88742!4f10.112570000000005!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Front",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794419812527!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQzFrc3F3UlE.!2m2!1d23.25463123135847!2d69.66849090573531!3f359.88742!4f10.112570000000005!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Ra Khengar Vav": {
+    "lat": 21.491745,
+    "lng": 70.383308,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794419857384!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQy10TUNURGc.!2m2!1d21.49202776431283!2d70.38442288596757!3f120!4f10!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Inside",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794419857384!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQy10TUNURGc.!2m2!1d21.49202776431283!2d70.38442288596757!3f120!4f10!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Sidi Bashir Mosque": {
+    "lat": 23.0277,
+    "lng": 72.6012,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794420028996!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ3N3ZHFHZ2dF!2m2!1d23.02359469605372!2d72.59987860841917!3f73.199356!4f11.254019999999997!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Front",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794420028996!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ3N3ZHFHZ2dF!2m2!1d23.02359469605372!2d72.59987860841917!3f73.199356!4f11.254019999999997!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Uparkot Fort": {
+    "lat": 21.5237,
+    "lng": 70.4695,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794420099767!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQy10bzZ1NUFF!2m2!1d21.52474747563394!2d70.47005320041616!3f103.17363!4f1.2379459999999938!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Ramparts",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794420099767!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQy10bzZ1NUFF!2m2!1d21.52474747563394!2d70.47005320041616!3f103.17363!4f1.2379459999999938!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  },
+  "Vav, Modhera": {
+    "lat": 23.582622,
+    "lng": 72.136998,
+    "map_embed": null,
+    "street_view_embed": "https://www.google.com/maps/embed?pb=!4v1794420202890!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJREVqSVBBYmc.!2m2!1d23.58328462318634!2d72.13343586478236!3f320!4f0!5f0.7820865974627469",
+    "has_360": true,
+    "has_walk": null,
+    "attribution": "Street View imagery and map data © Google",
+    "street_views": [
+      {
+        "label": "Tank edge",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1794420202890!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJREVqSVBBYmc.!2m2!1d23.58328462318634!2d72.13343586478236!3f320!4f0!5f0.7820865974627469",
+        "has_walk": null
+      }
+    ],
+    "verified": "2026-11-11",
+    "verified_by": "added by hand from Google Maps Share > Embed"
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Explore heritage | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+  <script src="/heritage.js?v=20261113n" defer></script>
+</head>
+<body class="hx">
+  <main class="hx-main">
+    <header class="hx-bar">
+      <a class="hx-back" id="hx-back" href="/index.html">Back to monument</a>
+      <div class="hx-title">
+        <h1 id="hx-name">Explore heritage</h1>
+        <p id="hx-place" class="hx-place"></p>
+      </div>
+      <div class="hx-tabs" role="tablist" aria-label="Ways to explore">
+        <button role="tab" id="tab-map" aria-controls="hx-stage" aria-selected="true" data-mode="map">Map</button>
+        <button role="tab" id="tab-360" aria-controls="hx-stage" aria-selected="false" data-mode="360">360° View</button>
+        <button role="tab" id="tab-walk" aria-controls="hx-stage" aria-selected="false" data-mode="walk">Street Walk</button>
+        <button role="tab" id="tab-aerial" aria-controls="hx-stage" aria-selected="false" data-mode="aerial">Aerial 3D</button>
+      </div>
+      <button type="button" class="hx-full" id="hx-full">Fullscreen</button>
+    </header>
+
+    <div class="hx-views" id="hx-views" role="group" aria-label="Viewpoints" hidden></div>
+
+    <section class="hx-stage" id="hx-stage" role="tabpanel" aria-labelledby="tab-map">
+      <div class="hx-loading" id="hx-loading" role="status">Loading…</div>
+      <div class="hx-note" id="hx-note" hidden></div>
+    </section>
+
+    <footer class="hx-foot">
+      <p id="hx-credit"></p>
+      <p class="hx-hint" id="hx-hint"></p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#182223">
+  <title>3D model | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/explore.css?v=20261221b">
+  <script defer src="https://cdn.jsdelivr.net/npm/babylonjs@9.0.0/babylon.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/babylonjs-loaders@9.0.0/babylonjs.loaders.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/earcut@2.2.4/dist/earcut.min.js"></script>
+  <script defer src="/procedural.js"></script>
+  <script defer src="/model.js"></script>
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="explore">
+  <header class="explore-header">
+    <a href="/" class="explore-brand">Virasat Atlas</a>
+    <nav aria-label="Virasat Atlas">
+      <a href="/index.html">Map and search</a>
+      <a href="/preserve.html">Preserve archive</a>
+    </nav>
+  </header>
+  <main class="explore-layout">
+    <section class="explore-stage" aria-label="3D model viewer">
+      <canvas id="model-world" tabindex="0" aria-label="3D model"></canvas>
+      <div class="explore-overlay">
+        <p class="explore-kicker" id="model-kicker">3D model</p>
+        <h1 id="model-name">Loading…</h1>
+        <p id="model-status" role="status">Loading the 3D model…</p>
+      </div>
+      <div class="explore-controls" id="model-controls" hidden>
+        <button id="model-orbit" type="button" aria-pressed="true">Look around outside</button>
+        <button id="model-walk" type="button" aria-pressed="false">Walk inside</button>
+        <button id="model-fly" type="button" aria-pressed="false">Fly freely</button>
+        <button id="model-reset" type="button">Reset view</button>
+        <div class="touch-walk" id="model-touch" aria-label="On-screen movement controls" hidden>
+          <button type="button" data-move="TurnLeft" aria-label="Look left">↶</button>
+          <button type="button" data-move="KeyW" aria-label="Move forward">↑</button>
+          <button type="button" data-move="TurnRight" aria-label="Look right">↷</button>
+          <button type="button" data-move="KeyA" aria-label="Move left">←</button>
+          <button type="button" data-move="KeyS" aria-label="Move backward">↓</button>
+          <button type="button" data-move="KeyD" aria-label="Move right">→</button>
+        </div>
+      </div>
+    </section>
+    <aside class="explore-panel" aria-label="Model details and evidence">
+      <div class="explore-subbar"><a id="model-map" class="hx-back" href="/index.html">← Back to monument</a></div>
+      <h2>How to explore</h2>
+      <p id="model-help">Drag to rotate and scroll to zoom. Choose <strong>Walk inside</strong> to enter the model on foot.</p>
+      <p id="model-description"></p>
+      <section id="model-evidence" aria-live="polite">
+        <h2>Evidence</h2>
+        <p>Loading approved claims…</p>
+      </section>
+      <p class="explore-credit" id="model-credit"></p>
+      <p id="model-links"></p>
+    </aside>
+  </main>
+  <noscript>This viewer needs JavaScript. <a href="/index.html">Open the archive map</a>.</noscript>
+</body>
+</html>

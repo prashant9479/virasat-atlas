@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ask the archive | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <script src="/listen.js"></script>
+  <script src="/script.js?v=20261113g" defer></script>
+  <script src="/ask.js?v=20261221c" defer></script>
+  <link rel="stylesheet" href="/theme.css?v=20261221e">
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main">
+    <header class="page-head">
+      <p class="crumbs"><a class="crumb-back" href="/index.html" data-back>← Back to map</a></p>
+      <h1>Ask the archive</h1>
+      <p class="page-lead">Answers come only from reviewed claims, site records, and field entries—every sentence cites its source. Ask in English, हिन्दी or ગુજરાતી.</p>
+    </header>
+
+    <form id="ask-form" class="preserve-card ask-card">
+      <div class="ask-label-row">
+        <label for="ask-q" class="ask-field-label">Your question</label>
+        <span id="ask-counter" class="ask-counter" aria-live="off">0 / 300</span>
+      </div>
+      <div class="ask-input-row">
+        <div class="ask-input-wrap">
+          <input id="ask-q" maxlength="300" minlength="3" required autocomplete="off" placeholder="e.g., How many storeys does Rani ki Vav have?">
+          <button id="ask-clear" type="button" class="ask-clear-btn" aria-label="Clear question" hidden>×</button>
+        </div>
+        <button id="ask-submit" class="btn primary ask-submit-btn" type="submit">Ask archive</button>
+      </div>
+      <div class="ask-examples-wrap" id="ask-examples">
+        <span class="ask-examples-label">Try asking:</span>
+        <div class="ask-chips">
+          <button type="button" class="chip-btn">How many storeys does Rani ki Vav have?</button>
+          <button type="button" class="chip-btn">Tell me about Rajwada Palace in Indore</button>
+          <button type="button" class="chip-btn">रानी की वाव में क्या है?</button>
+          <button type="button" class="chip-btn">Where is the Sun Temple?</button>
+        </div>
+      </div>
+    </form>
+
+    <p id="ask-status" role="status" aria-live="polite"></p>
+
+    <article id="ask-result" class="preserve-card ask-result-card" hidden>
+      <div class="ask-result-head">
+        <span class="tag ok" id="ask-badge">Grounded answer</span>
+        <div class="ask-result-actions">
+          <span id="ask-listen"></span>
+          <button id="ask-copy" type="button" class="btn outline small">Copy answer</button>
+          <button id="ask-again" type="button" class="btn ghost small">New question</button>
+        </div>
+      </div>
+      <p id="ask-answer"></p>
+      <p id="ask-note" class="muted"></p>
+
+      <div id="ask-none" class="ask-none" hidden>
+        <p class="ask-none-title">The archive has no record that answers this.</p>
+        <p class="muted">Virasat Atlas only answers from its own reviewed records, so it says so instead of guessing.</p>
+        <div id="ask-near" hidden>
+          <p class="ask-near-label"><strong>Closest places in the archive:</strong></p>
+          <ul id="ask-near-list" class="ask-near-list"></ul>
+        </div>
+      </div>
+
+      <h2 id="ask-sources-title" class="ask-sources-heading" hidden>Sources cited</h2>
+      <ol id="ask-sources" class="ask-sources-grid"></ol>
+      <p class="muted ask-disclaimer">Answers are synthesized only from the passages above. Open a source card to check the primary record.</p>
+    </article>
+  </main>
+</body>
+</html>

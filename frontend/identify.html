@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Identify a monument | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <script src="/identify.js?v=20261221c" defer></script>
+  <link rel="stylesheet" href="/theme.css?v=20261221e">
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main">
+    <header class="page-head">
+      <p class="crumbs"><a class="crumb-back" href="/index.html">← Back to map</a></p>
+      <h1>Identify a monument from a photo</h1>
+      <p class="page-lead">Upload or drop a photograph of a heritage site. AI checks which site in the archive matches it and says "not sure" instead of guessing.</p>
+    </header>
+
+    <form id="identify-form" class="preserve-card id-form-card">
+      <div id="identify-drop" class="dropzone" tabindex="0" role="button" aria-label="Choose a photo to identify">
+        <img id="identify-image" alt="Your uploaded photograph" hidden>
+        <div id="identify-drop-text" class="id-drop-empty">
+          <div class="id-drop-icon" aria-hidden="true">📷</div>
+          <p class="id-drop-title"><strong>Drop a monument photo here</strong></p>
+          <p class="muted">JPEG, PNG, WebP or GIF, up to 6 MB</p>
+          <button id="identify-choose" class="btn outline" type="button">Choose photo from device</button>
+        </div>
+        <input id="identify-file" name="photo" type="file" accept="image/jpeg,image/png,image/webp,image/gif" hidden>
+      </div>
+
+      <div id="identify-preview-bar" class="id-preview-bar" hidden>
+        <span id="identify-file-meta" class="muted"></span>
+        <div class="id-preview-actions">
+          <button id="identify-change" type="button" class="btn outline small">Change photo</button>
+          <button id="identify-remove" type="button" class="btn ghost small">Remove</button>
+        </div>
+      </div>
+
+      <div class="id-samples-box" id="identify-samples-row">
+        <span class="id-samples-label">No photo handy? Try a sample:</span>
+        <div id="identify-samples" class="id-samples-chips"></div>
+      </div>
+
+      <label class="check consent-box">
+        <input id="identify-consent" name="consent" type="checkbox">
+        <span>I agree to send this photo to Google's AI service for identification. Virasat Atlas does not store it.</span>
+      </label>
+
+      <div class="id-submit-row">
+        <button id="identify-go" class="btn primary" type="submit" disabled>Identify monument</button>
+      </div>
+    </form>
+
+    <p id="identify-status" role="status" aria-live="polite"></p>
+
+    <article id="identify-result" class="preserve-card result-card id-result-card" hidden>
+      <div class="result-photo" id="identify-match-photo" hidden></div>
+      <div class="result-text">
+        <div class="id-result-head">
+          <h2 id="identify-title"></h2>
+          <span id="identify-confidence" class="tag" hidden></span>
+        </div>
+        <p id="identify-reason" class="id-reason"></p>
+        <nav class="preserve-toolbar" id="identify-links" aria-label="Open this site"></nav>
+        <p class="muted">An AI identification can be wrong. Verify it against the site's record before relying on it.</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

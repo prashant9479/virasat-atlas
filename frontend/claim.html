@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Approved Evidence | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <script src="/script.js?v=20261113g" defer></script>
+  <script src="/claim.js?v=20261113g" defer></script>
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main">
+    <header>
+      <p class="crumbs"><a class="crumb-back" href="/index.html" data-back>← Back</a> <a class="crumb-sub" href="/preserve.html">Field Archive</a></p>
+      <h1>Approved evidence</h1>
+    </header>
+    <p id="claim-status" role="status">Loading evidence…</p>
+    <article id="claim-record" class="preserve-card" hidden>
+      <h2 id="claim-site"></h2>
+      <p id="claim-text"></p>
+      <p id="claim-source" class="muted"></p>
+      <p id="claim-classification" class="muted"></p>
+      <blockquote id="claim-excerpt" hidden></blockquote>
+      <section id="claim-proof" class="proof" hidden aria-labelledby="claim-proof-heading">
+        <h3 id="claim-proof-heading">Where this comes from</h3>
+        <dl id="claim-proof-facts" class="proof-facts"></dl>
+        <blockquote id="claim-quote" class="proof-quote" hidden></blockquote>
+        <p id="claim-translation" class="translated" hidden></p>
+        <div class="proof-page" id="claim-page-frame">
+          <div class="proof-crop" id="claim-page-crop">
+            <div class="proof-sheet" id="claim-page-box">
+              <img id="claim-page" alt="">
+            </div>
+          </div>
+        </div>
+        <button id="claim-page-full" class="link" type="button" hidden>Show the full page</button>
+        <p id="claim-proof-note" class="muted"></p>
+      </section>
+      <nav class="preserve-toolbar" aria-label="Evidence navigation">
+        <a id="claim-original" class="btn outline" hidden>Download permitted original</a>
+        <a id="claim-map" class="btn outline">Find on map</a>
+        <a id="claim-explore" class="btn primary" hidden>Locate in 3D</a>
+      </nav>
+    </article>
+  </main>
+</body>
+</html>

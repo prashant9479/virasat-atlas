@@ -1,0 +1,128 @@
+{
+ "measured_on": "2026-11-12",
+ "engine": "Tesseract 5.4.0.20240606",
+ "machine": "Windows-10",
+ "note": "Printed passages we wrote ourselves, drawn in the Nirmala UI font, with simulated ageing. Not handwritten manuscripts.",
+ "results": [
+  {
+   "language": "Hindi",
+   "condition": "Clean print",
+   "condition_key": "clean",
+   "image": "/assets/ocr_test/hindi-clean.png",
+   "truth": "रानी की वाव गुजरात के पाटन शहर में स्थित एक प्रसिद्ध बावड़ी है।\nइसका निर्माण ग्यारहवीं शताब्दी में सोलंकी वंश के समय हुआ था।\nइसकी दीवारों पर भगवान विष्णु के अवतारों की सुंदर नक्काशी है।\nवर्ष 2014 में इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+   "read": "रानी की वाव गुजरात के पाटन शहर में स्थित एक प्रसिद्ध बावड़ी है। इसका निर्माण ग्यारहवीं शताब्दी में सोलंकी वंश के समय हुआ था। इसकी दीवारों पर भगवान विष्णु के अवतारों की सुंदर नक्काशी है। वर्ष 2044 में इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+   "character_accuracy": 99.6,
+   "word_accuracy": 97.8
+  },
+  {
+   "language": "Hindi",
+   "condition": "Aged paper (yellowed, faded, speckled)",
+   "condition_key": "aged",
+   "image": "/assets/ocr_test/hindi-aged.png",
+   "truth": "रानी की वाव गुजरात के पाटन शहर में स्थित एक प्रसिद्ध बावड़ी है।\nइसका निर्माण ग्यारहवीं शताब्दी में सोलंकी वंश के समय हुआ था।\nइसकी दीवारों पर भगवान विष्णु के अवतारों की सुंदर नक्काशी है।\nवर्ष 2014 में इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+   "read": "रानी की वाव गुजरात के पाटन शहर में स्थित एक प्रसिद्ध बावड़ी है। इसंका निर्माण ग्यारहवीं शताब्दी में सोलंकी वंश के समय हुआ था। | इंसकी दीवारों पर भगवान विष्णु के अवंतारों की सुंदर नंक्काशी है। वर्ष 20:4 Aga यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+   "character_accuracy": 94.3,
+   "word_accuracy": 84.8
+  },
+  {
+   "language": "Hindi",
+   "condition": "Tilted by 2 degrees",
+   "condition_key": "tilted",
+   "image": "/assets/ocr_test/hindi-tilted.png",
+   "truth": "रानी की वाव गुजरात के पाटन शहर में स्थित एक प्रसिद्ध बावड़ी है।\nइसका निर्माण ग्यारहवीं शताब्दी में सोलंकी वंश के समय हुआ था।\nइसकी दीवारों पर भगवान विष्णु के अवतारों की सुंदर नक्काशी है।\nवर्ष 2014 में इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+   "read": "रानी की वाव गुजरात के पाटन शहर में स्थित एक प्रसिद्ध बावड़ी है। इसका निर्माण ग्यारहवीं शताब्दी में सोलंकी वंश के समय हुआ था। इसकी दीवारों पर भगवान विष्णु के अवतारों की सुंदर नक्काशी है। वर्ष 2074 में इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+   "character_accuracy": 99.6,
+   "word_accuracy": 97.8
+  },
+  {
+   "language": "Hindi",
+   "condition": "Low resolution (quick phone scan)",
+   "condition_key": "lowres",
+   "image": "/assets/ocr_test/hindi-lowres.png",
+   "truth": "रानी की वाव गुजरात के पाटन शहर में स्थित एक प्रसिद्ध बावड़ी है।\nइसका निर्माण ग्यारहवीं शताब्दी में सोलंकी वंश के समय हुआ था।\nइसकी दीवारों पर भगवान विष्णु के अवतारों की सुंदर नक्काशी है।\nवर्ष 2014 में इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+   "read": "रानी की वाव गुजरात के पाटन शहर में स्थित एक प्रसिद्ध बावड़ी है। इसका निर्माण ग्यारहवीं शताब्दी में सोलंकी वंश के समय हुआ था। इसकी दीवारों पर भगवान विष्णु के अवतारों की सुंदर नक्काशी है। वर्ष 2074 F इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+   "character_accuracy": 98.4,
+   "word_accuracy": 95.7
+  },
+  {
+   "language": "Gujarati",
+   "condition": "Clean print",
+   "condition_key": "clean",
+   "image": "/assets/ocr_test/gujarati-clean.png",
+   "truth": "અડાલજની વાવ ગાંધીનગર પાસે આવેલી પાંચ માળની સુંદર વાવ છે.\nતેનું બાંધકામ ઈ.સ. ૧૪૯૮માં પૂર્ણ થયું હતું.\nતેના સ્તંભો અને ગોખમાં હિંદુ અને ઇસ્લામી શૈલીનું મિશ્રણ જોવા મળે છે.\nઉનાળામાં પણ વાવની અંદર ઠંડક રહે છે.",
+   "read": "અડાલજની વાવ ગાંધીનગર પાસે આવેલી પાંચ માળની સુંદર વાવ છે. તેનું બાંધકામ ઈ.સ. ૧૪૯૮માં પૂર્ણ થયું હતું. તેના સ્તંભો અને ગોખમાં હિંદુ અને ઇસ્લામી શૈલીનું મિશ્રણ જોવા મળે છે. ઉનાળામાં પણ વાવની અંદર ઠંડક રહે છે.",
+   "character_accuracy": 100.0,
+   "word_accuracy": 100.0
+  },
+  {
+   "language": "Gujarati",
+   "condition": "Aged paper (yellowed, faded, speckled)",
+   "condition_key": "aged",
+   "image": "/assets/ocr_test/gujarati-aged.png",
+   "truth": "અડાલજની વાવ ગાંધીનગર પાસે આવેલી પાંચ માળની સુંદર વાવ છે.\nતેનું બાંધકામ ઈ.સ. ૧૪૯૮માં પૂર્ણ થયું હતું.\nતેના સ્તંભો અને ગોખમાં હિંદુ અને ઇસ્લામી શૈલીનું મિશ્રણ જોવા મળે છે.\nઉનાળામાં પણ વાવની અંદર ઠંડક રહે છે.",
+   "read": "અડાલજની વાવ ગાંધીનગર પાસે આવેલી પાંચ માળની સુંદર વાવ છે. તેનું બાંધકામ ઈ.સ. ૧૪૯૮માં પૂર્ણ થયું હતું. હ ! ક તેના સ્તંભો અને ગોખમાં હિંદુ અને ઇસ્લામી શૈલીનું મિશ્રણ જોવા મળે છે. ઉનાળામાં પણ વાવની અંદર ઠંડક રહે છે.",
+   "character_accuracy": 97.1,
+   "word_accuracy": 100.0
+  },
+  {
+   "language": "Gujarati",
+   "condition": "Tilted by 2 degrees",
+   "condition_key": "tilted",
+   "image": "/assets/ocr_test/gujarati-tilted.png",
+   "truth": "અડાલજની વાવ ગાંધીનગર પાસે આવેલી પાંચ માળની સુંદર વાવ છે.\nતેનું બાંધકામ ઈ.સ. ૧૪૯૮માં પૂર્ણ થયું હતું.\nતેના સ્તંભો અને ગોખમાં હિંદુ અને ઇસ્લામી શૈલીનું મિશ્રણ જોવા મળે છે.\nઉનાળામાં પણ વાવની અંદર ઠંડક રહે છે.",
+   "read": "અડાલજની વાવ ગાંધીનગર પાસે આવેલી પાંચ માળની સુંદર વાવ છે. તેનું બાંધકામ ઈ.સ. ૧૪૯૮માં પૂર્ણ થયું હતું. તેના સ્તંભો અને ગોખમાં હિંદુ અને ઇસ્લામી શૈલીનું મિશ્રણ જોવા મળે છે. ઉનાળામાં પણ વાવની અંદર ઠંડક રહે છે.",
+   "character_accuracy": 100.0,
+   "word_accuracy": 100.0
+  },
+  {
+   "language": "Gujarati",
+   "condition": "Low resolution (quick phone scan)",
+   "condition_key": "lowres",
+   "image": "/assets/ocr_test/gujarati-lowres.png",
+   "truth": "અડાલજની વાવ ગાંધીનગર પાસે આવેલી પાંચ માળની સુંદર વાવ છે.\nતેનું બાંધકામ ઈ.સ. ૧૪૯૮માં પૂર્ણ થયું હતું.\nતેના સ્તંભો અને ગોખમાં હિંદુ અને ઇસ્લામી શૈલીનું મિશ્રણ જોવા મળે છે.\nઉનાળામાં પણ વાવની અંદર ઠંડક રહે છે.",
+   "read": "અડાલજની વાવ ગાંધીનગર પાસે આવેલી પાંચ માળની સુંદર વાવ છે. તેનું બાંધકામ ઈ.સ. ૧૪૯૮માં પૂર્ણ થયું હતું. તેના સ્તંભો અને ગોખમાં હિંદુ અને ઇસ્લામી શૈલીનું મિશ્રણ જોવા મળે છે. ઉનાળામાં પણ વાવની અંદર ઠંડક રહે છે.",
+   "character_accuracy": 100.0,
+   "word_accuracy": 100.0
+  },
+  {
+   "language": "English",
+   "condition": "Clean print",
+   "condition_key": "clean",
+   "image": "/assets/ocr_test/english-clean.png",
+   "truth": "The Sun Temple at Modhera was built in 1026 under King Bhimdev I.\nIts stepped tank, Surya Kund, lies in front of the temple.\nThe assembly hall has carved pillars showing dancers and musicians.\nThe temple is protected by the Archaeological Survey of India.",
+   "read": "The Sun Temple at Modhera was built in 1026 under King Bhimdev I. Its stepped tank, Surya Kund, lies in front of the temple. The assembly hall has carved pillars showing dancers and musicians. The temple is protected by the Archaeological Survey of India.",
+   "character_accuracy": 100.0,
+   "word_accuracy": 100.0
+  },
+  {
+   "language": "English",
+   "condition": "Aged paper (yellowed, faded, speckled)",
+   "condition_key": "aged",
+   "image": "/assets/ocr_test/english-aged.png",
+   "truth": "The Sun Temple at Modhera was built in 1026 under King Bhimdev I.\nIts stepped tank, Surya Kund, lies in front of the temple.\nThe assembly hall has carved pillars showing dancers and musicians.\nThe temple is protected by the Archaeological Survey of India.",
+   "read": "The Sun Temple at Modhera.was built i in 1026 under King Bhimdey I. Its stepped tank, Surya Kund, lies.in front’ of the terple. The'assembly hall has. carved pillars showing dancers and musicians. The temple is protected by the Archaeological Survey of India:",
+   "character_accuracy": 96.1,
+   "word_accuracy": 75.0
+  },
+  {
+   "language": "English",
+   "condition": "Tilted by 2 degrees",
+   "condition_key": "tilted",
+   "image": "/assets/ocr_test/english-tilted.png",
+   "truth": "The Sun Temple at Modhera was built in 1026 under King Bhimdev I.\nIts stepped tank, Surya Kund, lies in front of the temple.\nThe assembly hall has carved pillars showing dancers and musicians.\nThe temple is protected by the Archaeological Survey of India.",
+   "read": "The Sun Temple at Modhera was built in 1026 under King Bhimdev I. Its stepped tank, Surya Kund, lies in front of the temple. The assembly hall has carved pillars showing dancers and musicians. The temple is protected by the Archaeological Survey of India.",
+   "character_accuracy": 100.0,
+   "word_accuracy": 100.0
+  },
+  {
+   "language": "English",
+   "condition": "Low resolution (quick phone scan)",
+   "condition_key": "lowres",
+   "image": "/assets/ocr_test/english-lowres.png",
+   "truth": "The Sun Temple at Modhera was built in 1026 under King Bhimdev I.\nIts stepped tank, Surya Kund, lies in front of the temple.\nThe assembly hall has carved pillars showing dancers and musicians.\nThe temple is protected by the Archaeological Survey of India.",
+   "read": "The Sun Temple at Modhera was built in 1026 under King Bhimdev I. Its stepped tank, Surya Kund, lies in front of the temple. The assembly hall has carved pillars showing dancers and musicians. The temple is protected by the Archaeological Survey of India.",
+   "character_accuracy": 100.0,
+   "word_accuracy": 100.0
+  }
+ ]
+}

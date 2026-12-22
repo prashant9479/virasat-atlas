@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#233b35">
+  <title>Landmark map | Virasat Atlas</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/landmarks.css">
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.7.1/dist/maplibre-gl.js" defer></script>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+  <script type="module" src="/landmarks.js?v=2"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Virasat Atlas <span>विरासत</span></a>
+    <nav aria-label="Main navigation"><a href="/index.html">Archive map & search</a><a href="/explore.html">Walk in 3D</a><a class="nav-primary" href="/preserve.html">Preserve & review</a></nav>
+  </header>
+  <main class="atlas-layout">
+    <aside class="sidebar">
+      <p class="eyebrow">THE LIVING HERITAGE ATLAS</p>
+      <h1>A closer look<br>at our heritage.</h1>
+      <p class="intro">Discover places on the map. Open a miniature to explore its story and the sources behind it.</p>
+      <form id="map-search" role="search">
+        <label for="place-query">Find a place or evidence</label>
+        <div class="search-row"><input id="place-query" type="search" placeholder="Try Jama Masjid…" maxlength="200"><button type="submit">Search</button></div>
+      </form>
+      <div class="filters"><label>Place type<select id="place-type"><option value="">All types</option></select></label><label>Period<select id="place-era"><option value="">All periods</option></select></label></div>
+      <p id="map-status" class="muted" role="status">Loading the local atlas…</p>
+      <div class="section-label"><h2>Places</h2><button id="pilot-view" class="text-button" type="button">Old Ahmedabad ↗</button></div>
+      <div id="place-list" class="place-list"></div>
+      <section id="search-evidence" aria-label="Evidence search results"></section>
+      <p class="footnote">Miniatures are illustrative and enlarged for visibility. Only reviewed claims appear as archive evidence.</p>
+    </aside>
+    <section class="map-stage" aria-label="Interactive landmark map">
+      <div id="landmark-map"></div>
+      <div class="map-toolbar"><span class="map-badge">GUJARAT · HERITAGE PLACES</span><button id="map-tilt" type="button" aria-pressed="true">3D tilt</button><button id="map-models" type="button" aria-pressed="true">Miniatures on</button></div>
+      <div id="map-notice" class="map-notice" role="status" hidden></div>
+      <article id="place-detail" class="detail-card" hidden aria-label="Selected landmark"></article>
+      <div class="map-hint">Drag to move · Scroll to zoom · Right-drag to rotate<br>On touch screens, use two fingers to tilt and rotate.</div>
+    </section>
+  </main>
+  <noscript>This map needs JavaScript. <a href="/index.html">Open the archive map</a>.</noscript>
+</body>
+</html>

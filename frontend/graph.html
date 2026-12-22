@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Knowledge graph | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <style>
+    .graph-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; align-items: start; }
+    #graph-canvas { height: 68vh; min-height: 420px; border: 1px solid #c9b896; border-radius: 12px; background: #fbf6ea; }
+    .graph-side { display: grid; gap: 12px; }
+    .graph-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
+    .graph-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+    .graph-legend s { display: inline-block; width: 26px; border-top: 3px solid #8a6d3b; margin-right: 5px; vertical-align: 4px; text-decoration: none; }
+    .graph-legend .dashed { border-top-style: dashed; }
+    .graph-legend .thick { border-top-width: 5px; }
+    @media (max-width: 860px) { .graph-layout { grid-template-columns: 1fr; } }
+  </style>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.30.2/cytoscape.min.js"></script>
+  <script defer src="/graph.js?v=20261113g"></script>
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main" style="max-width: 1200px">
+    <header>
+      <p class="crumbs"><a class="crumb-back" href="/index.html">← Back to map</a></p>
+      <h1>Knowledge graph</h1>
+      <p>How the archive's sites connect through periods, types, states, themes and reviewed claims. Every line says what kind of evidence it rests on.</p>
+    </header>
+    <div class="preserve-toolbar">
+      <label class="field">Region <select id="graph-state"><option value="">All India</option></select></label>
+      <label class="check"><input type="checkbox" id="graph-near" checked> Nearby sites</label>
+      <label class="check"><input type="checkbox" id="graph-claims" checked> Reviewed claims</label>
+      <label class="check"><input type="checkbox" id="graph-themes" checked> Themes</label>
+      <button id="graph-expand" class="btn outline small" type="button" hidden>Expand all</button>
+    </div>
+    <p id="graph-status" role="status" aria-live="polite">Loading the graph…</p>
+    <div class="graph-layout">
+      <div id="graph-canvas" role="img" aria-label="Knowledge graph of heritage sites"></div>
+      <aside class="graph-side">
+        <section class="preserve-card" id="graph-details"><h2>Select a node</h2><p class="muted">Click a site, period, type, state, theme or claim to see how it connects.</p></section>
+        <section class="preserve-card">
+          <h2>Legend</h2>
+          <p class="graph-legend">
+            <span><i style="background:#2f7d6d"></i>Site</span><span><i style="background:#c9962b"></i>Period</span>
+            <span><i style="background:#7a5aa6"></i>Type</span><span><i style="background:#3b6ea8"></i>State</span>
+            <span><i style="background:#8a8a8a"></i>Theme</span><span><i style="background:#b5452f"></i>Claim</span>
+          </p>
+          <p class="graph-legend">
+            <span><s></s>Site record</span><span><s class="thick"></s>Approved claim</span><span><s class="dashed"></s>Computed from coordinates</span>
+          </p>
+          <p id="graph-counts" class="muted"></p>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

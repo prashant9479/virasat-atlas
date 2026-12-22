@@ -1,0 +1,20 @@
+{
+  "Taj Mahal": {
+    "slug": "taj-mahal",
+    "points": "/assets/reconstructions/taj-mahal/points.ply",
+    "credits": "/assets/reconstructions/taj-mahal/CREDITS.csv",
+    "point_count": 290766,
+    "photos_used": 102,
+    "photos_total": 190,
+    "method": "COLMAP structure-from-motion and multi-view stereo on free Wikimedia Commons photos"
+  },
+  "Rani ki Vav": {
+    "slug": "rani-ki-vav",
+    "points": "/assets/reconstructions/rani-ki-vav/points.ply",
+    "credits": "/assets/reconstructions/rani-ki-vav/CREDITS.csv",
+    "point_count": 567305,
+    "photos_used": 168,
+    "photos_total": 241,
+    "method": "COLMAP structure-from-motion and multi-view stereo on free Wikimedia Commons photos"
+  }
+}

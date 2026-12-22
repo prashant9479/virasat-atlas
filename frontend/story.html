@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Story | Virasat Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+  <script src="/story.js?v=20261221b" defer></script>
+  <style>
+    body.story-page { background: #0d1118; color: #f2f4f8; height: auto; min-height: 100dvh; overflow-y: visible; overflow-x: hidden; }
+    .st-wrap {
+      width: 100%; max-width: 1160px; margin: 0 auto; padding: 12px 16px 24px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .st-topbar {
+      width: 100%; max-width: min(100%, calc((100dvh - var(--nav-h, 56px) - 130px) * 16 / 9));
+      margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    }
+    .st-back {
+      display: inline-flex; align-items: center; gap: 8px;
+      min-height: 38px; padding: 7px 14px; border-radius: 999px;
+      background: rgba(255,255,255,.1); color: #fff; text-decoration: none;
+      border: 1px solid rgba(255,255,255,.24); font: 600 14px var(--sans); cursor: pointer;
+      transition: background .16s ease, border-color .16s ease;
+    }
+    .st-back:hover, .st-back:focus-visible { background: rgba(255,255,255,.2); border-color: #E2A400; outline: none; }
+    .st-meta-bar { display: flex; align-items: center; gap: 10px; min-width: 0; margin-left: auto; text-align: right; }
+    .st-site-label { font: 600 14px var(--sans); color: #e2e6f0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 34vw; }
+    .st-lang {
+      background: rgba(255,255,255,.1); color: #fff; border: 1px solid rgba(255,255,255,.26);
+      border-radius: 999px; min-height: 38px; padding: 6px 12px; font: 600 13.5px var(--sans); cursor: pointer;
+    }
+    .st-lang option { color: #1B2230; background: #fff; }
+    .st-lang:hover, .st-lang:focus-visible { border-color: #E2A400; outline: none; }
+    .st-open-map { color: #E2A400; font: 600 13.5px var(--sans); text-decoration: none; white-space: nowrap; padding: 6px 10px; border-radius: 8px; }
+    .st-open-map:hover, .st-open-map:focus-visible { background: rgba(226,164,0,.14); text-decoration: underline; }
+
+    .st-stage {
+      position: relative;
+      width: 100%;
+      max-width: min(100%, calc((100dvh - var(--nav-h, 56px) - 130px) * 16 / 9));
+      aspect-ratio: 16 / 9;
+      min-height: 320px;
+      margin: 0 auto;
+      background: #000; border-radius: 16px; overflow: hidden;
+      box-shadow: 0 12px 44px rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.08);
+    }
+    .st-stage:fullscreen { width: 100%; max-width: none; max-height: none; aspect-ratio: auto; min-height: 100dvh; border-radius: 0; border: 0; }
+    .st-photo { position: absolute; inset: -4%; background-size: cover; background-position: center; opacity: 0; transition: opacity 1.1s ease; will-change: transform, opacity; }
+    .st-photo.on { opacity: 1; }
+    .st-photo.move-a { animation: st-kb-a 12s ease-out forwards; }
+    .st-photo.move-b { animation: st-kb-b 12s ease-out forwards; }
+    .st-photo.move-c { animation: st-kb-c 12s ease-out forwards; }
+    @keyframes st-kb-a { from { transform: scale(1.02) translate(0, 0); } to { transform: scale(1.14) translate(-2%, -1.5%); } }
+    @keyframes st-kb-b { from { transform: scale(1.14) translate(2%, 1%); } to { transform: scale(1.03) translate(0, 0); } }
+    @keyframes st-kb-c { from { transform: scale(1.05) translate(-2%, 1%); } to { transform: scale(1.15) translate(2%, -1%); } }
+    @media (prefers-reduced-motion: reduce) { .st-photo.move-a, .st-photo.move-b, .st-photo.move-c { animation: none; } .st-photo { transition: none; } }
+
+    .st-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.56) 0%, rgba(0,0,0,.05) 28%, rgba(0,0,0,.08) 50%, rgba(0,0,0,.86) 100%); pointer-events: none; }
+    .st-stage-head { position: absolute; top: 14px; left: 16px; right: 16px; z-index: 4; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; }
+    .st-stage-head > * { pointer-events: auto; }
+    .st-chapter { color: #E2A400; font: 700 13.5px var(--sans); letter-spacing: .04em; text-transform: uppercase; text-shadow: 0 1px 4px rgba(0,0,0,.8); margin: 0; }
+    .st-stage-back {
+      display: inline-flex; align-items: center; gap: 6px;
+      min-height: 36px; padding: 6px 12px; border-radius: 999px;
+      background: rgba(13,17,24,.72); color: #fff; text-decoration: none;
+      border: 1px solid rgba(255,255,255,.28); font: 600 13px var(--sans); cursor: pointer;
+      backdrop-filter: blur(6px);
+    }
+    .st-stage-back:hover, .st-stage-back:focus-visible { background: rgba(13,17,24,.94); border-color: #E2A400; outline: none; }
+
+    .st-title { position: absolute; left: 6%; right: 6%; top: 45%; transform: translateY(-50%); text-align: center; color: #fff; text-shadow: 0 3px 18px rgba(0,0,0,.85); pointer-events: none; }
+    .st-title h1 { font-family: var(--serif); font-size: clamp(24px, 4.4vw, 56px); margin: 0; line-height: 1.06; }
+    .st-title p { font-size: clamp(13.5px, 1.6vw, 20px); margin: 8px 0 0; color: #f3e6c7; }
+    .st-caption { position: absolute; left: 5%; right: 5%; bottom: 82px; color: #fff; font-size: clamp(15px, 2vw, 24px); line-height: 1.42; text-align: center; text-shadow: 0 2px 10px rgba(0,0,0,.92); max-height: 44%; overflow-y: auto; padding: 0 6px; }
+    .st-caption .st-when { display: block; color: #E2A400; font-weight: 800; font-size: .84em; margin-bottom: 4px; }
+    .st-source { display: block; font-size: .62em; color: #d9d2c0; margin-top: 6px; }
+    .st-source a { color: #f3e6c7; }
+    .st-credit { position: absolute; right: 14px; bottom: 58px; color: rgba(255,255,255,.78); font-size: 11.5px; max-width: 55%; text-align: right; text-shadow: 0 1px 3px #000; }
+    .st-credit a { color: inherit; }
+
+    .st-bar { position: absolute; left: 0; right: 0; bottom: 0; min-height: 52px; display: flex; align-items: center; gap: 6px; padding: 6px 12px; background: rgba(13,17,24,.84); backdrop-filter: blur(8px); z-index: 4; }
+    .st-bar button { background: none; border: 0; color: #fff; font: 600 14px var(--sans); cursor: pointer; min-height: 38px; min-width: 38px; padding: 6px 10px; border-radius: 8px; white-space: nowrap; }
+    .st-bar button:hover, .st-bar button:focus-visible { background: rgba(255,255,255,.16); outline: none; }
+    .st-dots { flex: 1; display: flex; gap: 4px; align-items: center; min-width: 60px; }
+    .st-dots i { flex: 1; height: 24px; display: flex; align-items: center; cursor: pointer; position: relative; }
+    .st-dots i::before { content: ""; width: 100%; height: 5px; border-radius: 3px; background: rgba(255,255,255,.26); display: block; }
+    .st-dots i.done::before { background: #E2A400; }
+    .st-dots i.now::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 5px; margin-top: -2.5px; border-radius: 3px; background: #E2A400; transform-origin: left; animation: st-fill var(--d, 8s) linear forwards; }
+    .st-dots i.now.paused::after { animation-play-state: paused; }
+    @keyframes st-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+    .st-start { position: absolute; inset: 0; z-index: 3; display: grid; place-items: center; background: rgba(8,11,16,.44); padding: 20px; text-align: center; }
+    .st-start-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 14px; }
+    .st-start button.st-begin-btn { background: #E2A400; color: #1B2230; border: 0; border-radius: 999px; font: 700 18px var(--sans); padding: 14px 28px; min-height: 48px; cursor: pointer; box-shadow: 0 6px 24px rgba(0,0,0,.55); }
+    .st-start button.st-begin-btn:hover, .st-start button.st-begin-btn:focus-visible { background: #f2b718; outline: 3px solid #fff; outline-offset: 2px; }
+    .st-start p { color: #fff; margin: 12px 0 0; text-align: center; text-shadow: 0 1px 6px #000; font-size: 14.5px; }
+
+    .st-end { position: absolute; inset: 0; z-index: 5; display: grid; place-content: center; gap: 14px; text-align: center; background: rgba(13,17,24,.88); backdrop-filter: blur(8px); color: #fff; padding: 24px 18px 66px; overflow-y: auto; }
+    .st-end h2 { font-family: var(--serif); margin: 0; font-size: clamp(22px, 3vw, 34px); }
+    .st-end nav { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; max-width: 720px; }
+    .st-end a, .st-end button { background: #fff; color: #26357F; border: 0; border-radius: 999px; min-height: 42px; padding: 10px 18px; font: 700 14.5px var(--sans); text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+    .st-end a.gold { background: #E2A400; color: #1B2230; }
+    .st-end a.ghost, .st-end button.ghost { background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.28); }
+    .st-end-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+    .st-note { color: #aeb4c2; font-size: 13.5px; margin: 2px auto 0; line-height: 1.5; width: 100%; max-width: min(100%, calc((100dvh - var(--nav-h, 56px) - 130px) * 16 / 9)); }
+    .st-note strong { color: #fff; }
+    .st-voice { background: rgba(255,255,255,.1); color: #fff; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 6px 8px; min-height: 36px; font: 13px var(--sans); max-width: 190px; }
+    .st-voice option { color: #1B2230; }
+    .st-voice-label { color: #cdd2de; font-size: 12.5px; }
+    .st-voice-label[hidden], .st-voice[hidden] { display: none; }
+    .st-status-box { color: #fff; text-align: center; padding: 48px 18px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; display: grid; gap: 14px; justify-items: center; }
+    .st-status { margin: 0; font-size: 16px; color: #e2e6f0; }
+
+    @media (max-width: 760px) {
+      .st-voice-label { display: none; }
+      .st-voice { max-width: 110px; }
+      .st-topbar, .st-note { max-width: 100%; }
+      .st-stage { max-width: 100%; aspect-ratio: auto; min-height: 58dvh; }
+      .st-title { top: 40%; }
+      .st-caption { bottom: 96px; font-size: 16px; }
+      .st-credit { display: none; }
+      .st-bar { flex-wrap: wrap; padding: 6px 8px; gap: 4px; }
+      .st-dots { order: -1; flex: 1 0 100%; }
+      .st-bar button { padding: 6px 8px; font-size: 13.5px; min-height: 40px; }
+      .st-site-label { display: none; }
+    }
+  </style>
+</head>
+<body class="story-page">
+  <main class="st-wrap">
+    <div class="st-topbar">
+      <a class="st-back" id="st-back" href="/index.html">← Back to monument</a>
+      <div class="st-meta-bar">
+        <span class="st-site-label" id="st-site-label"></span>
+        <label class="sr-only" for="st-lang">Story language</label>
+        <select id="st-lang" class="st-lang" data-no-i18n aria-label="Story language">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+          <option value="gu">ગુજરાતી (Gujarati)</option>
+        </select>
+        <a class="st-open-map" id="st-open-map" href="/index.html" hidden>View on map</a>
+      </div>
+    </div>
+
+    <div id="st-status-box" class="st-status-box">
+      <p id="st-status" class="st-status" role="status">Preparing the story…</p>
+      <a class="st-back" id="st-status-back" href="/index.html" hidden>← Return to Atlas map</a>
+    </div>
+
+    <section id="st-stage" class="st-stage" hidden aria-label="Monument story" data-no-i18n>
+      <div class="st-photo" id="st-photo-a"></div>
+      <div class="st-photo" id="st-photo-b"></div>
+      <div class="st-shade"></div>
+      <div class="st-stage-head">
+        <p class="st-chapter" id="st-chapter" aria-live="off"></p>
+        <a class="st-stage-back" id="st-stage-back" href="/index.html" aria-label="Exit story and go back">← Back</a>
+      </div>
+      <div class="st-title" id="st-title" hidden><h1 id="st-name"></h1><p id="st-sub"></p></div>
+      <p class="st-caption" id="st-caption" aria-live="polite"></p>
+      <p class="st-credit" id="st-credit"></p>
+      <div class="st-bar">
+        <button type="button" id="st-prev" aria-label="Previous scene">◀</button>
+        <button type="button" id="st-play" aria-label="Pause">Pause</button>
+        <button type="button" id="st-next" aria-label="Next scene">▶</button>
+        <div class="st-dots" id="st-dots" role="group" aria-label="Scenes"></div>
+        <label class="st-voice-label" id="st-voice-label" for="st-voice" hidden>Voice</label>
+        <select id="st-voice" class="st-voice" hidden></select>
+        <button type="button" id="st-mute" aria-pressed="false">Sound on</button>
+        <button type="button" id="st-full">Fullscreen</button>
+      </div>
+      <div class="st-start" id="st-start">
+        <div>
+          <button type="button" id="st-begin" class="st-begin-btn">▶ Watch the story</button>
+          <p id="st-length"></p>
+        </div>
+      </div>
+      <div class="st-end" id="st-end" hidden>
+        <h2 id="st-end-title">Now explore it yourself</h2>
+        <nav id="st-end-links"></nav>
+        <div class="st-end-actions">
+          <button type="button" id="st-replay">↺ Watch again</button>
+          <a class="ghost" id="st-end-back" href="/index.html">← Back to monument</a>
+        </div>
+      </div>
+    </section>
+    <p class="st-note" id="st-voice-tip" hidden>For a natural, human-sounding narrator, open this page in <strong>Microsoft Edge</strong>: it has free voices such as Neerja and Prabhat (Indian English).</p>
+    <p class="st-note" id="st-note"></p>
+  </main>
+</body>
+</html>

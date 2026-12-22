@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Virasat Atlas</title>
+  <meta name="description" content="Field notes, photographs and scanned documents from Gujarat's heritage sites, placed on a searchable map.">
+  <meta name="theme-color" content="#F2E8D2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2328306B'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23A9482A' stroke='%23F2E8D2' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css?v=20261221b">
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+</head>
+<body>
+<script src="/nav.js?v=20261221b"></script>
+<div id="app">
+  <aside id="panel" data-sheet="half" aria-label="Atlas controls">
+    <button id="sheetHandle" class="sheet-handle" type="button" aria-label="Expand or collapse the panel" aria-expanded="true"><span></span></button>
+
+    <header class="brand">
+      <div class="brand-top">
+        <h1>Virasat Atlas <span lang="hi" class="brand-hi">विरासत</span></h1>
+        <dl class="stats" id="stats" aria-label="Archive size">
+          <div><dt>sites</dt><dd id="statSites" class="skel" aria-busy="true">&nbsp;</dd></div>
+          <div><dt>entries</dt><dd id="statEntries" class="skel" aria-busy="true">&nbsp;</dd></div>
+        </dl>
+      </div>
+      <div class="region">
+        <label for="region">Region</label>
+        <select id="region" aria-label="Region"><option value="gujarat">Gujarat</option></select>
+      </div>
+      <div class="region-pills" id="regionPills" role="group" aria-label="Quick region shortcuts"></div>
+      <p class="tagline" id="tagline">Field notes from India's heritage, placed on the map.</p>
+    </header>
+
+    <div class="scroll">
+      <section class="block search-block" aria-labelledby="searchLabel">
+        <label id="searchLabel" for="q" class="sr-only">Search the archive</label>
+        <div class="search">
+          <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search in English, हिन्दी or ગુજરાતી">
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <div class="actions">
+        <div class="actions-pair">
+          <button id="btnAddEntry" class="btn terracotta" type="button">+ Add field entry</button>
+          <button id="btnSuggestSite" class="btn outline" type="button">+ Suggest monument</button>
+        </div>
+        <button id="startHere" class="start-here" type="button" hidden>
+          <span class="sh-label">Featured</span>
+          <strong id="startHereName">Rani ki Vav</strong>
+          <span class="sh-sub" id="startHereSub">360° view, 3D, reviewed facts and answers</span>
+        </button>
+      </div>
+
+      <details class="sect" id="filterSect">
+        <summary><span>Filters <span id="filterCount" class="filter-count" hidden></span></span></summary>
+        <div class="filter-group">
+          <p class="group-title" id="ftTypes">Site type</p>
+          <div class="chips" id="chipTypes" role="group" aria-labelledby="ftTypes"></div>
+        </div>
+        <div class="filter-group">
+          <p class="group-title" id="ftEras">Era</p>
+          <div class="chips" id="chipEras" role="group" aria-labelledby="ftEras"></div>
+        </div>
+        <div class="filter-group">
+          <p class="group-title" id="ftThemes">Theme</p>
+          <div class="chips" id="chipThemes" role="group" aria-labelledby="ftThemes"></div>
+        </div>
+        <div class="filter-group">
+          <button id="chipUnesco" class="chip" type="button" aria-pressed="false">UNESCO World Heritage only</button>
+          <button id="clearFilters" class="link" type="button" hidden>Clear filters</button>
+        </div>
+      </details>
+
+      <details class="sect" id="trailSect">
+        <summary>Build a trail</summary>
+        <form id="trailForm" class="stack" novalidate>
+          <label class="field">Theme
+            <select id="trailTheme"><option value="">Any theme</option></select>
+          </label>
+          <label class="field">Stops
+            <input id="trailStops" type="number" min="2" max="15" value="6" inputmode="numeric">
+          </label>
+          <label class="check"><input id="trailLoc" type="checkbox"> Start from my location</label>
+          <button class="btn primary" type="submit" id="trailGo">Build trail</button>
+        </form>
+        <div id="trailOut" class="trail-out" aria-live="polite"></div>
+      </details>
+
+      <section class="block results-block" aria-labelledby="listTitle">
+        <h2 id="listTitle" class="list-title">Sites on the map</h2>
+        <ul id="results" class="results"><li class="skel-row" aria-hidden="true"></li><li class="skel-row" aria-hidden="true"></li><li class="skel-row" aria-hidden="true"></li><li class="skel-row" aria-hidden="true"></li><li class="skel-row" aria-hidden="true"></li></ul>
+      </section>
+    </div>
+  </aside>
+
+  <button id="panelToggle" class="panel-toggle" type="button" aria-controls="panel" aria-expanded="true" title="Hide or show sidebar">‹</button>
+
+  <main id="map" aria-label="Map of heritage sites"></main>
+  <div id="mapLoading" class="map-loading" role="status">Loading monuments…</div>
+
+  <details id="legend">
+    <summary>Legend</summary>
+    <ul id="legendList"></ul>
+    <p class="legend-note"><span class="ring"></span> Gold ring: UNESCO World Heritage</p>
+  </details>
+
+  <button id="tlChip" class="map-chip" type="button" aria-controls="timeline">Timeline ▸</button>
+
+  <section id="timeline" aria-label="Filter sites by century">
+    <div class="tl-head">
+      <strong id="tlLabel">All centuries</strong>
+      <button id="tlReset" class="link" type="button" hidden>Reset</button>
+      <button id="tlHide" class="link tl-hide" type="button">Hide</button>
+    </div>
+    <div class="tl-bars" id="tlBars" aria-hidden="true"></div>
+    <div class="tl-sliders">
+      <input id="tlFrom" type="range" min="-30" max="20" step="1" value="-30" aria-label="Earliest century">
+      <input id="tlTo" type="range" min="-30" max="20" step="1" value="20" aria-label="Latest century">
+    </div>
+    <div class="tl-axis" aria-hidden="true"><span>30th c. BCE</span><span>1st c.</span><span>20th c.</span></div>
+  </section>
+
+  <aside id="drawer" tabindex="-1" aria-label="Site details" hidden></aside>
+
+  <div id="intro" class="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle" hidden>
+    <div class="intro-card">
+      <button id="introClose" class="intro-x" type="button" aria-label="Close the welcome screen">&times;</button>
+      <h1 id="introTitle">Virasat Atlas <span lang="hi">विरासत</span></h1>
+      <p class="intro-line">Explore India's heritage on a map, in 360° and 3D, with every fact sourced.</p>
+      <ul class="intro-feat" id="introFeat"></ul>
+      <div class="intro-actions">
+        <button id="introMap" class="btn primary" type="button">Explore the map</button>
+        <a class="btn outline" href="/tours.html">360° Tours</a>
+        <a class="btn outline" href="/ask.html">Ask the archive</a>
+      </div>
+      <p><button id="introTour" class="link" type="button">Take the 90-second tour</button></p>
+    </div>
+  </div>
+
+  <div id="pickBanner" role="status" hidden>
+    <span>Click the map to place the entry.</span>
+    <button id="pickCancel" class="btn small outline" type="button">Cancel</button>
+  </div>
+</div>
+
+<dialog id="entryDlg" aria-labelledby="entryH">
+  <form id="entryForm" class="dlg" novalidate>
+    <header class="dlg-head">
+      <h2 id="entryH">Add field entry</h2>
+      <button class="x" type="button" data-close aria-label="Close">&times;</button>
+    </header>
+    <label class="field">Title
+      <input id="eTitle" name="title" required maxlength="300" autocomplete="off">
+    </label>
+    <label class="field">Notes
+      <textarea id="eBody" name="body" rows="5" required placeholder="What did you see, hear or read here? Any language works."></textarea>
+    </label>
+    <div class="tagbox">
+      <p class="group-title">Tags found in your text</p>
+      <div id="eTags" class="tags" aria-live="polite"></div>
+    </div>
+    <div class="row2">
+      <label class="field">Kind
+        <select id="eKind" name="kind">
+          <option value="journal">Journal</option>
+          <option value="photo">Photo</option>
+          <option value="document">Document</option>
+          <option value="folklore">Folklore</option>
+        </select>
+      </label>
+      <label class="field">Author
+        <input id="eAuthor" name="author" maxlength="100" autocomplete="name">
+      </label>
+    </div>
+    <label class="field">Site
+      <select id="eSite"><option value="">Match to the nearest site automatically</option></select>
+    </label>
+    <label class="field">State
+      <input id="eState" name="state" list="stateList" maxlength="60" autocomplete="off" placeholder="Type a state, e.g. Rajasthan (optional)">
+      <datalist id="stateList"></datalist>
+      <span class="hint">Leave empty to use the nearest site's state, which can be wrong far from any site.</span>
+    </label>
+    <div class="field">
+      <span class="lbl">Location</span>
+      <div class="loc-row">
+        <button id="ePick" class="btn outline small" type="button">Drop a pin on the map</button>
+        <span id="eLoc" class="muted">No location set</span>
+        <button id="eLocClear" class="link" type="button" hidden>Remove</button>
+      </div>
+    </div>
+    <label class="field">Photo
+      <input id="eImage" type="file" accept="image/jpeg,image/png,image/webp,image/gif">
+    </label>
+    <p id="eErr" class="err" role="alert" hidden></p>
+    <footer class="dlg-foot">
+      <button class="btn outline" type="button" id="eCancel">Cancel</button>
+      <button class="btn terracotta" type="submit" id="eSave">Save entry</button>
+    </footer>
+  </form>
+</dialog>
+
+<dialog id="ocrDlg" aria-labelledby="ocrH">
+  <form id="ocrForm" class="dlg" novalidate>
+    <header class="dlg-head">
+      <h2 id="ocrH">Digitise document</h2>
+      <button class="x" type="button" data-close aria-label="Close">&times;</button>
+    </header>
+    <p class="muted">Upload a scan or photo of a printed or handwritten page. The text is read, tagged and can be saved as a searchable entry.</p>
+    <label class="field">Scan or photo
+      <input id="oFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/tiff">
+    </label>
+    <label class="field">Language of the page
+      <select id="oLang">
+        <option value="hin+eng">Hindi and English</option>
+        <option value="guj+eng">Gujarati and English</option>
+        <option value="eng">English</option>
+      </select>
+    </label>
+    <button id="oRead" class="btn primary" type="button">Read text</button>
+    <p id="oErr" class="err" role="alert" hidden></p>
+
+    <div id="oResult" hidden>
+      <label class="field">Recognised text <span class="muted">(edit anything the scan got wrong)</span>
+        <textarea id="oText" rows="8"></textarea>
+      </label>
+      <div class="tagbox">
+        <p class="group-title">Tags found in the text</p>
+        <div id="oTags" class="tags" aria-live="polite"></div>
+      </div>
+      <div class="row2">
+        <label class="field">Title
+          <input id="oTitle" maxlength="300" placeholder="Digitised document" autocomplete="off">
+        </label>
+        <label class="field">Author
+          <input id="oAuthor" maxlength="100" autocomplete="name">
+        </label>
+      </div>
+      <label class="field">Site
+        <select id="oSite"><option value="">Leave unattached</option></select>
+      </label>
+      <footer class="dlg-foot">
+        <button class="btn outline" type="button" data-close>Close</button>
+        <button class="btn terracotta" type="submit" id="oSave">Save as entry</button>
+      </footer>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="siteDlg" aria-labelledby="siteH">
+  <form id="siteForm" class="dlg" novalidate>
+    <header class="dlg-head">
+      <h2 id="siteH">Suggest a historical monument</h2>
+      <button class="x" type="button" data-close aria-label="Close">&times;</button>
+    </header>
+    <p class="muted">Spotted a heritage site or hidden monument that is missing from the map? Share it here. A researcher will verify the location and details before publishing it.</p>
+    <label class="field">Monument name
+      <input id="sName" name="name" required minlength="2" maxlength="200" autocomplete="off" placeholder="e.g. Bolia Sarkar ki Chhatri">
+    </label>
+    <div class="row2">
+      <label class="field">Type
+        <select id="sType" name="site_type" required>
+          <option value="temple">Temple</option>
+          <option value="palace">Palace</option>
+          <option value="fort">Fort</option>
+          <option value="stepwell">Stepwell</option>
+          <option value="mausoleum">Mausoleum / Chhatri</option>
+          <option value="mosque">Mosque</option>
+          <option value="memorial">Memorial</option>
+          <option value="harappan-site">Harappan site</option>
+          <option value="craft">Living craft</option>
+        </select>
+      </label>
+      <label class="field">Era or dynasty (optional)
+        <input id="sEra" name="era" maxlength="50" placeholder="e.g. Princely/Maratha">
+      </label>
+    </div>
+    <div class="row2">
+      <label class="field">District / City (optional)
+        <input id="sDistrict" name="district" maxlength="100" placeholder="e.g. Indore">
+      </label>
+      <label class="field">State (optional)
+        <input id="sState" name="state" list="stateList" maxlength="60" placeholder="e.g. Madhya Pradesh">
+      </label>
+    </div>
+    <div class="field">
+      <span class="lbl">Location on map (required)</span>
+      <div class="loc-row">
+        <button id="sPick" class="btn outline small" type="button">Drop a pin on the map</button>
+        <button id="sGeo" class="btn outline small" type="button">Use my location</button>
+        <span id="sLoc" class="muted">No location set</span>
+        <button id="sLocClear" class="link" type="button" hidden>Remove</button>
+      </div>
+    </div>
+    <label class="field">What is this place? (history, architecture, condition)
+      <textarea id="sDesc" name="description" rows="4" required minlength="10" maxlength="10000" placeholder="Describe what you observed, approximate period, and any inscriptions or landmarks nearby."></textarea>
+    </label>
+    <div class="row2">
+      <label class="field">Your name (optional)
+        <input id="sAuthor" name="contributor_name" maxlength="100" autocomplete="name">
+      </label>
+      <label class="field">Source / plaque note (optional)
+        <input id="sSource" name="source_note" maxlength="300" placeholder="e.g. Personal visit / stone plaque">
+      </label>
+    </div>
+    <label class="field">Local folklore or story (optional)
+      <textarea id="sFolklore" name="folklore" rows="2" maxlength="5000"></textarea>
+    </label>
+    <label class="field">Photo of the monument (optional, JPEG/PNG/WebP)
+      <input id="sPhoto" type="file" accept="image/jpeg,image/png,image/webp">
+      <span class="hint">EXIF location data is stripped automatically; the photo is held privately until verified.</span>
+    </label>
+    <p id="sErr" class="err" role="alert" hidden></p>
+    <footer class="dlg-foot">
+      <button class="btn outline" type="button" id="sCancel">Cancel</button>
+      <button class="btn terracotta" type="submit" id="sSave">Submit for review</button>
+    </footer>
+  </form>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script defer src="script.js?v=20261113g"></script>
+<script defer src="listen.js"></script>
+<script defer src="compare.js"></script>
+<script defer src="contribute.js"></script>
+<script defer src="app.js?v=20261221a"></script>
+</body>
+</html>

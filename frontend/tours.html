@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>360° Tours | Virasat Atlas</title>
+  <meta name="description" content="Look around Indian heritage monuments in real 360° street-level imagery, from inside the monument where it exists.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <style>
+    .tr-tools { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 6px; }
+    .tr-tools input, .tr-tools select { padding: 9px 12px; border: 1px solid var(--line); border-radius: var(--radius); font: inherit; background: #fff; min-width: 200px; }
+    .tr-count { color: var(--ink-soft); margin: 4px 0 14px; }
+    .tr-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+    .tr-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+    .tr-grid { align-items: stretch; }
+    .tr-photo { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--indigo, #1B2A4A); color: #fff;
+      display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; padding: 14px 16px; }
+    /* Shown until the photo arrives, and kept when a monument has no free photo: never an empty box. */
+    .tr-ph-mark { font-size: 34px; font-weight: 800; line-height: 1; color: var(--turmeric, #E5A823); letter-spacing: -0.5px; }
+    .tr-ph-text { font-size: 14px; opacity: .85; margin-top: 4px; }
+    .tr-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; opacity: 0; transition: opacity .35s ease; }
+    .tr-photo img.loaded { opacity: 1; }
+    @media (prefers-reduced-motion: reduce) { .tr-photo img { transition: none; } }
+    .tr-body { padding: 12px 16px 6px; display: grid; gap: 6px; align-content: start; flex: 1; }
+    .tr-actions { display: flex; gap: 8px; padding: 8px 16px 14px; flex-wrap: wrap; margin-top: auto; }
+    .tr-actions .btn { flex: 1 1 auto; text-align: center; white-space: nowrap; }
+    .tr-views .walkable { background: var(--turmeric); color: #1B2230; font-weight: 700; }
+    .tr-card h2 { font-size: 18px; color: var(--indigo); margin: 0; }
+    .tr-meta { font-size: 14px; color: var(--ink-soft); margin: 0; }
+    .tr-views { display: flex; gap: 6px; flex-wrap: wrap; margin: 2px 0 6px; }
+    .tr-views span { background: var(--indigo-soft); color: var(--indigo); border-radius: 999px; padding: 1px 10px; font-size: 13px; font-weight: 600; }
+    .tr-empty { padding: 20px; background: #fff; border: 1px dashed var(--line); border-radius: var(--radius); }
+  </style>
+  <script src="/nav.js?v=20261221b" defer></script>
+  <script src="/tours.js?v=20261113x" defer></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main" style="max-width: 1100px">
+    <header>
+      <p class="crumbs"><a class="crumb-back" href="/index.html">← Back to map</a></p>
+      <h1>360° Tours</h1>
+      <p>Look around real heritage sites in street-level 360° imagery, from inside the monument wherever it exists. Pick a monument, then turn, zoom and follow the arrows where the imagery is connected.</p>
+    </header>
+    <div class="tr-tools">
+      <label class="sr-only" for="tr-q">Search monuments</label>
+      <input id="tr-q" type="search" placeholder="Search a monument" autocomplete="off">
+      <label class="sr-only" for="tr-state">State</label>
+      <select id="tr-state"><option value="">All states</option></select>
+    </div>
+    <p class="tr-count" id="tr-count" role="status"></p>
+    <div class="tr-grid" id="tr-grid"></div>
+    <p class="muted" style="margin-top:22px">Imagery is from Google Street View and from Mapillary contributors (CC BY-SA 4.0), shown through their own official embedded viewers with credit. Where a monument has no 360° imagery of its own, the map is shown instead.</p>
+  </main>
+</body>
+</html>

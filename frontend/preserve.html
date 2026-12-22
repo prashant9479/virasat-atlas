@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preserve | Virasat Atlas</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Hind:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261221b">
+  <script src="/script.js?v=20261113g" defer></script>
+  <script src="/preserve.js?v=20261221b" defer></script>
+  <link rel="stylesheet" href="/theme.css?v=20261221d">
+  <script src="/nav.js?v=20261221b" defer></script>
+</head>
+<body class="preserve">
+  <main class="preserve-main preserve-wide" data-no-i18n>
+    <p id="preserve-status" role="status" aria-live="polite"></p>
+    <p id="preserve-success" class="ok-banner" role="status" aria-live="polite" hidden></p>
+    <p id="preserve-error" class="err" role="alert" hidden></p>
+
+    <!-- Email-only researcher login -->
+    <section id="preserve-login-wrap" class="login-wrap">
+      <form id="preserve-login" class="preserve-card stack login-card" method="post">
+        <p class="crumbs"><a class="crumb-back" href="/index.html">← Back to map</a></p>
+        <h1>Researcher Sign-in</h1>
+        <p class="muted">Sign in with your researcher email and password to review sources, verify monument submissions, and approve public claims.</p>
+        <label class="field">Email address
+          <input name="email" type="email" autocomplete="username" placeholder="researcher@virasat.local" required>
+        </label>
+        <label class="field">Password
+          <input name="password" type="password" autocomplete="current-password" required>
+        </label>
+        <button class="btn primary" type="submit">Sign in</button>
+      </form>
+    </section>
+
+    <!-- Clean researcher workspace -->
+    <div id="preserve-workspace" hidden>
+      <header class="ws-topbar preserve-card">
+        <div class="ws-topbar-left">
+          <p class="crumbs"><a href="/index.html">Map</a> › Preserve</p>
+          <div class="ws-title-row">
+            <h1>Preserve Workspace</h1>
+            <span id="preserve-user-badge" class="tag ok" hidden></span>
+          </div>
+          <div id="preserve-overview" class="ws-metrics" role="status"></div>
+        </div>
+        <div class="ws-topbar-actions">
+          <button id="preserve-open-upload" class="btn terracotta" type="button">+ Upload source</button>
+          <button id="preserve-refresh" class="btn outline small" type="button">Refresh</button>
+          <button id="preserve-signout" class="btn outline small" type="button">Sign out</button>
+        </div>
+      </header>
+
+      <nav class="preserve-ws-tabs" role="tablist" aria-label="Preserve sections">
+        <button type="button" class="ws-tab" role="tab" data-ws-tab="sources" aria-selected="true">Sources &amp; Claims</button>
+        <button type="button" class="ws-tab" role="tab" data-ws-tab="submissions" aria-selected="false">Monument Submissions <span id="preserve-sub-badge" class="tab-badge" hidden>0</span></button>
+        <button type="button" class="ws-tab" role="tab" data-ws-tab="entries" aria-selected="false">Entries &amp; Sites</button>
+        <button type="button" class="ws-tab" role="tab" data-ws-tab="photos" aria-selected="false">Photo Contributions <span id="preserve-contrib-badge" class="tab-badge" hidden>0</span></button>
+        <button type="button" class="ws-tab" role="tab" data-ws-tab="models" aria-selected="false">3D Models</button>
+      </nav>
+
+      <!-- TAB 1: Master-Detail Sources & Claims -->
+      <div class="preserve-master-detail" data-ws-panel="sources" role="tabpanel">
+        <aside class="preserve-card lib-pane" aria-labelledby="preserve-library-heading">
+          <div class="preserve-card-head">
+            <h2 id="preserve-library-heading">Sources</h2>
+            <span id="preserve-lib-count" class="muted"></span>
+          </div>
+          <div class="lib-controls">
+            <input id="preserve-lib-search" type="search" placeholder="Search filename or source…" aria-label="Search saved sources">
+            <div class="lib-filters" id="preserve-lib-filters" role="group" aria-label="Filter sources by status">
+              <button type="button" class="chip" data-lib-status="all" aria-pressed="true">All</button>
+              <button type="button" class="chip" data-lib-status="needs_review" aria-pressed="false">Ready</button>
+              <button type="button" class="chip" data-lib-status="failed" aria-pressed="false">Failed</button>
+              <button type="button" class="chip" data-lib-status="queued" aria-pressed="false">Queued</button>
+            </div>
+          </div>
+          <ul id="preserve-lib-list" class="lib-list" aria-label="Sources list"></ul>
+          <button id="preserve-more" class="btn outline small" type="button" hidden>Load more sources</button>
+        </aside>
+
+        <section class="preserve-card detail-pane" aria-label="Selected source workspace">
+          <div id="preserve-empty-detail" class="preserve-empty">
+            <h3>No source selected</h3>
+            <p class="muted">Pick a document from the left or click <strong>+ Upload source</strong> to extract text, verify claims, and inspect historical dates.</p>
+          </div>
+
+          <div id="preserve-detail" hidden>
+            <div class="detail-head">
+              <div>
+                <h2 id="preserve-filename"></h2>
+                <p id="preserve-metadata" class="muted"></p>
+              </div>
+              <div class="detail-head-right">
+                <span id="preserve-file-status" class="tag" aria-live="polite"></span>
+                <div class="preserve-toolbar">
+                  <button id="preserve-preview" class="btn outline small" type="button">Preview scan</button>
+                  <button id="preserve-download" class="btn outline small" type="button">Download</button>
+                  <button id="preserve-process" class="btn primary small" type="button" hidden>Extract text</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="preserve-reread-box" class="reread-box" hidden>
+              <label class="check"><input id="preserve-reread-consent" type="checkbox"> I have permission to send this source's page images to Google's AI service.</label>
+              <button id="preserve-reread" class="btn outline small" type="button">Re-read with AI</button>
+            </div>
+
+            <div id="preserve-original-preview"></div>
+
+            <!-- Focused sub-tabs inside the selected source -->
+            <div class="src-subtabs" role="tablist" aria-label="Source tools">
+              <button type="button" class="src-subtab" role="tab" data-src-tab="read" aria-selected="true">Read &amp; Translate</button>
+              <button type="button" class="src-subtab" role="tab" data-src-tab="claims" aria-selected="false">Claims &amp; Review <span id="preserve-claims-badge" class="tab-badge soft" hidden>0</span></button>
+              <button type="button" class="src-subtab" role="tab" data-src-tab="dates" aria-selected="false">Dates &amp; AI Drafts</button>
+            </div>
+
+            <!-- Sub-tab 1: Read & Translate -->
+            <div data-src-panel="read" role="tabpanel">
+              <div id="preserve-units"></div>
+            </div>
+
+            <!-- Sub-tab 2: Claims & Review -->
+            <div data-src-panel="claims" role="tabpanel" hidden>
+              <section id="preserve-claims" hidden>
+                <div class="preserve-card-head">
+                  <h3>Claims from this source</h3>
+                  <div id="preserve-claim-filters" class="lib-filters" role="group" aria-label="Filter claims">
+                    <button type="button" class="chip" data-claim-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="chip" data-claim-filter="approved" aria-pressed="false">Approved</button>
+                    <button type="button" class="chip" data-claim-filter="draft" aria-pressed="false">Drafts</button>
+                    <button type="button" class="chip" data-claim-filter="rejected" aria-pressed="false">Rejected</button>
+                  </div>
+                </div>
+                <ul id="preserve-claim-list"></ul>
+                <form id="preserve-claim-form" method="post" class="stack" hidden>
+                  <div class="preserve-card-head">
+                    <p id="preserve-claim-unit" class="muted"></p>
+                    <button id="preserve-claim-cancel" class="link" type="button">Cancel</button>
+                  </div>
+                  <details open>
+                    <summary>Extracted source text <span class="muted">(highlight any line to quote it)</span></summary>
+                    <pre id="preserve-claim-preview"></pre>
+                    <button id="preserve-use-selection" class="btn outline small" type="button">Use highlighted text as excerpt</button>
+                  </details>
+                  <div class="row2">
+                    <label class="field">Heritage site
+                      <select name="site_id" required></select>
+                    </label>
+                    <label class="field">3D feature
+                      <select name="feature"><option value="">General site claim</option></select>
+                    </label>
+                  </div>
+                  <label class="field">Public claim statement
+                    <textarea name="statement" rows="3" maxlength="1200" required></textarea>
+                  </label>
+                  <div class="row2">
+                    <label class="field">Category<select name="field_kind"><option value="evidence">Evidence passage</option><option value="monument">Monument</option><option value="location">Location</option><option value="architecture">Architecture</option><option value="material">Material</option><option value="history">History</option><option value="culture">Culture</option></select></label>
+                    <label class="field">Classification<select name="classification"><option value="uncertain">Uncertain / needs verification</option><option value="source_fact">Stated in the source</option><option value="interpretation">Interpretation</option></select></label>
+                  </div>
+                  <label class="field">Exact excerpt from source
+                    <textarea name="excerpt" rows="3" maxlength="1200" required></textarea>
+                    <span id="preserve-excerpt-match" class="hint"></span>
+                  </label>
+                  <fieldset id="preserve-decision" hidden>
+                    <legend>Researcher review decision</legend>
+                    <label class="field">Status
+                      <select name="status">
+                        <option value="draft">Draft</option>
+                        <option value="approved">Approved and searchable</option>
+                        <option value="rejected">Rejected</option>
+                      </select>
+                    </label>
+                    <label class="field">Reviewer note
+                      <textarea name="note" rows="2" maxlength="1200"></textarea>
+                    </label>
+                    <label class="check">
+                      <input name="public_original" type="checkbox"> Allow showing the full source page publicly as proof
+                    </label>
+                  </fieldset>
+                  <div class="preserve-toolbar">
+                    <button class="btn primary" type="submit">Save claim</button>
+                  </div>
+                </form>
+                <ol id="preserve-history"></ol>
+              </section>
+            </div>
+
+            <!-- Sub-tab 3: Dates & AI Drafts -->
+            <div data-src-panel="dates" role="tabpanel" hidden>
+              <section id="preserve-dates" class="dates-sect" hidden aria-labelledby="preserve-dates-heading">
+                <h3 id="preserve-dates-heading">Dates mentioned in this source</h3>
+                <p class="muted">Sorted chronologically. Vikram Samvat, Shaka and Hijri years show their Common Era equivalent.</p>
+                <ol id="preserve-date-list" class="dates"></ol>
+              </section>
+              <section id="preserve-drafts" hidden>
+                <h3>Suggest draft claims</h3>
+                <p class="muted">Local extraction finds candidate passages without external calls. Up to 12 units / 24 KB per source.</p>
+                <form id="preserve-draft-form" class="stack">
+                  <label class="field">Suggestion method
+                    <select name="provider">
+                      <option value="local">Local excerpts · free &amp; private</option>
+                      <option value="adaption">Adaption AI · configured budget</option>
+                    </select>
+                  </label>
+                  <div id="preserve-paid-options" hidden>
+                    <label class="check"><input name="consent" type="checkbox"> I have permission to send this source's text to Adaption.</label>
+                    <label class="field">Max cost (USD)<input name="max_cost_usd" type="number" min="0" max="10" step="0.001" value="0"></label>
+                  </div>
+                  <div class="preserve-toolbar">
+                    <button class="btn primary small" type="submit">Generate suggestions</button>
+                  </div>
+                </form>
+                <p id="preserve-provider-status" class="muted"></p>
+                <div id="preserve-job-list"></div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- TAB 2: Monument Submissions -->
+      <section class="preserve-card" id="preserve-submissions" data-ws-panel="submissions" role="tabpanel" hidden aria-labelledby="preserve-sub-heading">
+        <div class="preserve-overview-head">
+          <div>
+            <h2 id="preserve-sub-heading">Visitor monument submissions</h2>
+            <p class="muted">Historical sites shared by visitors from the map. Verify location and details before publishing.</p>
+          </div>
+          <button type="button" class="btn outline small" id="preserve-sub-refresh">Refresh list</button>
+        </div>
+        <div class="lib-filters" id="preserve-sub-tabs" role="group" aria-label="Filter monument submissions">
+          <button type="button" class="chip" data-sub-status="pending" aria-pressed="true">Pending verification</button>
+          <button type="button" class="chip" data-sub-status="approved" aria-pressed="false">Approved</button>
+          <button type="button" class="chip" data-sub-status="rejected" aria-pressed="false">Rejected</button>
+        </div>
+        <div id="preserve-sub-list" class="sub-list"></div>
+      </section>
+
+      <!-- TAB 3: User Field Entries & Published Sites Moderation -->
+      <section class="preserve-card" id="preserve-entries-panel" data-ws-panel="entries" role="tabpanel" hidden aria-labelledby="preserve-entries-heading">
+        <div class="preserve-overview-head">
+          <div>
+            <h2 id="preserve-entries-heading">Field entries &amp; published monuments</h2>
+            <p class="muted">Edit or remove visitor-uploaded field notes and manage published monuments on the public map.</p>
+          </div>
+          <button type="button" class="btn outline small" id="preserve-entries-refresh">Refresh list</button>
+        </div>
+        <div class="mod-toolbar">
+          <div class="lib-filters" id="preserve-mod-tabs" role="group" aria-label="Moderation view">
+            <button type="button" class="chip" data-mod-mode="entries" aria-pressed="true">User field entries</button>
+            <button type="button" class="chip" data-mod-mode="sites" aria-pressed="false">Published monuments</button>
+          </div>
+          <input id="preserve-mod-search" type="search" placeholder="Search by title, monument, author, or state…" aria-label="Search entries or monuments">
+        </div>
+        <div id="preserve-mod-list" class="sub-list"></div>
+      </section>
+
+      <!-- TAB 4: Photo Contributions -->
+      <section class="preserve-card" id="preserve-contrib" data-ws-panel="photos" role="tabpanel" hidden aria-labelledby="preserve-contrib-heading">
+        <div class="preserve-overview-head">
+          <div>
+            <h2 id="preserve-contrib-heading">Photo contributions</h2>
+            <p class="muted">Visitor photos for building 3D reconstructions. Approved photos stay private until reconstructed.</p>
+          </div>
+          <button type="button" class="btn outline small" id="preserve-contrib-refresh">Refresh list</button>
+        </div>
+        <div class="lib-filters" id="preserve-contrib-tabs" role="group" aria-label="Filter photo contributions">
+          <button type="button" class="chip" data-contrib-status="pending" aria-pressed="true">Pending review</button>
+          <button type="button" class="chip" data-contrib-status="approved" aria-pressed="false">Approved</button>
+          <button type="button" class="chip" data-contrib-status="rejected" aria-pressed="false">Rejected</button>
+        </div>
+        <div id="preserve-contrib-list" class="contrib-grid"></div>
+      </section>
+
+      <!-- TAB 4: 3D Models -->
+      <div class="preserve-columns preserve-models-grid" data-ws-panel="models" role="tabpanel" hidden>
+        <section class="preserve-card" aria-labelledby="preserve-real-heading">
+          <h2 id="preserve-real-heading">Verify a real 3D model match</h2>
+          <p class="muted">Check Sketchfab matches by site name and approve or hide incorrect models.</p>
+          <form id="preserve-real-form" class="stack">
+            <label class="field">Site<select name="site_id" required></select></label>
+            <button class="btn outline" type="submit">Look up 3D model</button>
+          </form>
+          <div id="preserve-real-result" aria-live="polite"></div>
+        </section>
+
+        <section class="preserve-card" aria-labelledby="preserve-glb-heading">
+          <h2 id="preserve-glb-heading">Import a 3D miniature (.glb)</h2>
+          <p class="muted">Search downloadable models or upload a verified GLB file for the public map.</p>
+          <form id="preserve-model-search" class="stack">
+            <label class="field">Search Sketchfab<input name="query" minlength="2" maxlength="150" placeholder="Landmark name and city" required></label>
+            <button class="btn outline" type="submit">Search models</button>
+          </form>
+          <div id="preserve-model-results"></div>
+          <form id="preserve-model-upload" class="stack">
+            <label class="field">Map location<select name="site_id" required></select></label>
+            <label class="field">Model file (.glb, up to 40 MB)<input name="file" type="file" accept=".glb" required></label>
+            <label class="field">Creator credit<input name="credit" maxlength="300" required></label>
+            <label class="field">Licence<input name="license" maxlength="300" required></label>
+            <label class="field">Source page<input name="source_url" type="url" placeholder="https://…" maxlength="1000"></label>
+            <div class="row2">
+              <label class="field">Width on map (m)<input name="width_metres" type="number" min="5" max="200" value="80" required></label>
+              <label class="field">Rotation (deg)<input name="bearing" type="number" min="-180" max="180" value="0" required></label>
+            </div>
+            <label class="check"><input name="rights_confirmed" type="checkbox" required> I have permission to display and distribute this model.</label>
+            <button class="btn primary" type="submit">Save miniature to map</button>
+          </form>
+          <p id="preserve-model-saved" role="status"></p>
+        </section>
+      </div>
+    </div>
+
+    <!-- Focused Upload Source Modal -->
+    <dialog id="preserve-upload-dlg" aria-labelledby="preserve-upload-heading">
+      <form id="preserve-upload" class="dlg stack" method="post" enctype="multipart/form-data">
+        <header class="dlg-head">
+          <h2 id="preserve-upload-heading">Upload a source</h2>
+          <button class="x" type="button" id="preserve-upload-close" aria-label="Close">&times;</button>
+        </header>
+        <div class="field">PDF, JPEG, PNG, DOCX, PPTX or PPT
+          <div id="preserve-drop" class="dropzone" tabindex="0" role="button" aria-label="Choose files to add">
+            <p><strong>Drop files here</strong></p>
+            <button id="preserve-choose" class="btn outline small" type="button">Choose files</button>
+            <p id="preserve-chosen" class="muted" aria-live="polite"></p>
+            <input name="file" type="file" accept=".pdf,.jpg,.jpeg,.png,.docx,.pptx,.ppt" multiple hidden>
+          </div>
+        </div>
+        <label class="field">Source or contributor
+          <input name="source" maxlength="500" placeholder="e.g. Indore District Gazetteer, 1971">
+        </label>
+        <label class="field">Licence or permission
+          <textarea name="rights" maxlength="500" rows="2" placeholder="e.g. Public domain / Researcher permission recorded"></textarea>
+        </label>
+        <div class="row2">
+          <label class="field">Text reading engine
+            <select name="ocr_engine">
+              <option value="tesseract">Standard reading (server)</option>
+              <option value="gemini">AI reading (Gemini)</option>
+            </select>
+          </label>
+          <label class="field">OCR language
+            <select name="ocr_language">
+              <option value="hin+eng">Hindi and English</option>
+              <option value="guj+eng">Gujarati and English</option>
+              <option value="eng">English</option>
+            </select>
+          </label>
+        </div>
+        <label class="check" id="preserve-ai-consent" hidden><input name="ai_consent" type="checkbox"> I have permission to send page images to Google AI.</label>
+        <ol id="preserve-batch" aria-live="polite"></ol>
+        <footer class="dlg-foot">
+          <button class="btn outline" type="button" id="preserve-upload-cancel">Cancel</button>
+          <button class="btn primary" type="submit">Save and extract</button>
+        </footer>
+      </form>
+    </dialog>
+  </main>
+</body>
+</html>
